@@ -1,0 +1,163 @@
+{
+ "schema": "cain42.v6.lineage.v1",
+ "note": "Main lines only; every study is in the registry.",
+ "nodes": [
+  {
+   "id": "KSR-81R",
+   "group": "KSR",
+   "outcome": "supported by its own rule; control later corrected"
+  },
+  {
+   "id": "KSR-143R",
+   "group": "KSR",
+   "outcome": "no second-order gain at equal compute"
+  },
+  {
+   "id": "RSI-SO-2",
+   "group": "Higher-order",
+   "outcome": "partial"
+  },
+  {
+   "id": "LINEAGE-1",
+   "group": "Generations",
+   "outcome": "not supported"
+  },
+  {
+   "id": "LINEAGE-2",
+   "group": "Generations",
+   "outcome": "explained by compute"
+  },
+  {
+   "id": "LINEAGE-3",
+   "group": "Generations",
+   "outcome": "no effect"
+  },
+  {
+   "id": "V4",
+   "group": "Engines",
+   "outcome": "reports compounding; no all-options-on control"
+  },
+  {
+   "id": "V5",
+   "group": "Engines",
+   "outcome": "reports compounding; no all-options-on control"
+  },
+  {
+   "id": "HO-7..HO-10 (older V6-V9)",
+   "group": "Engines",
+   "outcome": "gain depends on a false-positive penalty"
+  },
+  {
+   "id": "STREAM-V2/HDA-1",
+   "group": "Invention",
+   "outcome": "supported; 16 of 17 checks"
+  },
+  {
+   "id": "DISCOP-1",
+   "group": "Invention",
+   "outcome": "gates failed"
+  },
+  {
+   "id": "DISCOP-2",
+   "group": "Invention",
+   "outcome": "inverses help; recursion adds no tasks"
+  },
+  {
+   "id": "IGNITION-1",
+   "group": "Recursion",
+   "outcome": "one step helps; no compounding"
+  },
+  {
+   "id": "EXTBENCH-RSI-1",
+   "group": "External tasks",
+   "outcome": "H2 inconclusive"
+  },
+  {
+   "id": "E155",
+   "group": "Groups",
+   "outcome": "name rule not met"
+  },
+  {
+   "id": "SUPERORGANISM-V6",
+   "group": "V6/V7",
+   "outcome": "2 of 5 and 1 of 5 primary tests"
+  },
+  {
+   "id": "SUPERORGANISM-V7",
+   "group": "V6/V7",
+   "outcome": "4 of 18 tests under the frozen rule"
+  },
+  {
+   "id": "ASCENT-1",
+   "group": "V6/V7",
+   "outcome": "see recursion/ascent1"
+  },
+  {
+   "id": "RECUR-7",
+   "group": "V6/V7",
+   "outcome": "see recursion/recur7"
+  }
+ ],
+ "edges": [
+  {
+   "to": "KSR-143R",
+   "relation": "control corrected by",
+   "from": "KSR-81R"
+  },
+  {
+   "to": "LINEAGE-2",
+   "relation": "followed by",
+   "from": "LINEAGE-1"
+  },
+  {
+   "to": "LINEAGE-3",
+   "relation": "followed by",
+   "from": "LINEAGE-2"
+  },
+  {
+   "to": "V5",
+   "relation": "followed by",
+   "from": "V4"
+  },
+  {
+   "to": "HO-7..HO-10 (older V6-V9)",
+   "relation": "followed by",
+   "from": "V5"
+  },
+  {
+   "to": "DISCOP-2",
+   "relation": "repaired by",
+   "from": "DISCOP-1"
+  },
+  {
+   "to": "SUPERORGANISM-V6",
+   "relation": "mechanism reused",
+   "from": "DISCOP-2"
+  },
+  {
+   "to": "ASCENT-1",
+   "relation": "engine reused",
+   "from": "DISCOP-2"
+  },
+  {
+   "to": "ASCENT-1",
+   "relation": "question repeated with headroom",
+   "from": "IGNITION-1"
+  },
+  {
+   "to": "SUPERORGANISM-V7",
+   "relation": "followed by",
+   "from": "SUPERORGANISM-V6"
+  },
+  {
+   "to": "RECUR-7",
+   "relation": "engine reused",
+   "from": "SUPERORGANISM-V6"
+  },
+  {
+   "to": "RECUR-7",
+   "relation": "question repeated with controls",
+   "from": "SUPERORGANISM-V7"
+  }
+ ]
+}

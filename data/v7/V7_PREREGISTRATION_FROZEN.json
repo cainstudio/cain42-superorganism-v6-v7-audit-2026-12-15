@@ -1,0 +1,145 @@
+{
+  "frozen_at_utc": "2026-12-15T18:31:51Z",
+  "config": {
+    "schema": "cain42.v7_preregistration.v1",
+    "experiment_id": "V7-G0-G5-LONGITUDINAL-3DOMAIN-DEV-2026-12-15",
+    "scope": "DEVELOPMENT_AND_VALIDATION_ONLY (zero protected SyGuS/SRBench access)",
+    "v6_baseline_commit": "15540aabd6095b527649ea3633949192a5e8e174",
+    "domains": [
+      "string_cipher_dev",
+      "bitvector_algebra_dev",
+      "graph_state_dev"
+    ],
+    "seeds_per_domain": {
+      "string_cipher_dev": [
+        7101,
+        7102,
+        7103,
+        7104,
+        7105,
+        7106,
+        7107,
+        7108,
+        7109,
+        7110,
+        7111,
+        7112
+      ],
+      "bitvector_algebra_dev": [
+        7201,
+        7202,
+        7203,
+        7204,
+        7205,
+        7206,
+        7207,
+        7208,
+        7209,
+        7210,
+        7211,
+        7212
+      ],
+      "graph_state_dev": [
+        7301,
+        7302,
+        7303,
+        7304,
+        7305,
+        7306,
+        7307,
+        7308,
+        7309,
+        7310,
+        7311,
+        7312
+      ]
+    },
+    "tasks_per_seed": {
+      "train": 8,
+      "dev_check": 6,
+      "heldout_eval": 36
+    },
+    "budgets": {
+      "r1_slot_budget": 320,
+      "r2_slot_budget": 360,
+      "nonrec_slot_budget": 680,
+      "g3_micro_probe_tasks": 4,
+      "g3_micro_probe_budget": 750,
+      "v6_hardprune_probe_tasks": 8,
+      "v6_hardprune_probe_budget": 850,
+      "g5_diag_budget": 800,
+      "eval_task_budget": 1700,
+      "eval_max_cost": 5
+    },
+    "arms": [
+      "G0_FROZEN_PLAIN",
+      "G1_DISCOVER_R1",
+      "G2_LAW_COMPILE_R2",
+      "G3_SOFT_EB_YIELD",
+      "G4_META_CANON_MACROS",
+      "G5_LONGITUDINAL_GOV",
+      "V6_FROZEN_G3_HARDPRUNE",
+      "C_HANDWRITTEN",
+      "C_COMPUTE_MATCHED_NONREC",
+      "C_RANDOM_SEARCH",
+      "C_NO_INHERITANCE",
+      "C_INHERITANCE_ONLY",
+      "C_RESET_MEMORY",
+      "C_FIXED_SCHEDULE_NO_PLANNER"
+    ],
+    "primary_hypotheses": [
+      {
+        "id": "H1_V7_vs_G0",
+        "treatment": "G4_META_CANON_MACROS",
+        "control": "G0_FROZEN_PLAIN",
+        "sesoi": 0.1,
+        "ops_cap": 1.0
+      },
+      {
+        "id": "H2_V7_G3_vs_V6_G3",
+        "treatment": "G3_SOFT_EB_YIELD",
+        "control": "V6_FROZEN_G3_HARDPRUNE",
+        "sesoi": 0.0,
+        "ops_cap": 1.0,
+        "note": "V7 fixes V6 hard-pruning regression & profiling overhead"
+      },
+      {
+        "id": "H3_V7_G4_vs_G1",
+        "treatment": "G4_META_CANON_MACROS",
+        "control": "G1_DISCOVER_R1",
+        "sesoi": 0.02,
+        "ops_cap": 1.05
+      },
+      {
+        "id": "H4_V7_G4_vs_HAND",
+        "treatment": "G4_META_CANON_MACROS",
+        "control": "C_HANDWRITTEN",
+        "sesoi": 0.02,
+        "ops_cap": 1.15
+      },
+      {
+        "id": "H5_V7_G4_vs_NONREC",
+        "treatment": "G4_META_CANON_MACROS",
+        "control": "C_COMPUTE_MATCHED_NONREC",
+        "sesoi": 0.02,
+        "ops_cap": 1.05
+      },
+      {
+        "id": "H6_V7_G2_vs_NO_INHERIT",
+        "treatment": "G2_LAW_COMPILE_R2",
+        "control": "C_NO_INHERITANCE",
+        "sesoi": 0.0,
+        "ops_cap": 1.0
+      }
+    ],
+    "multiple_comparison_correction": "Holm-Bonferroni across H1..H6 per domain (exact 2^12 = 4,096 paired sign-flip permutations)",
+    "max_workers": 1
+  },
+  "source_sha256": {
+    "v7_engine/v7_organism.py": "81ddfa720db3c6c460afc8f1587c48d96fd5af5a6f2532acacae90e09f677b52",
+    "v7_engine/v7_discovery_core.py": "11ccbaa5663b02b30a1d24cb8abcbb731cf2639692f9bdef909b2b126286bede",
+    "v7_engine/v7_domains.py": "2ac744d1d24808d7fb2c3c24841820e6435176f389b89d174eba6132ed50884a",
+    "governor/v7_resource_governor.py": "b4c4e6d8bd41eb54d8395b5da4a36fc7ecc73de6edeb2ff660c316a372bf3433",
+    "experiments/run_v7_evolution.py": "c03900d7ceaaf6e3ae93dd5c5d606aa88918025a4581261501e1c1880b37644a"
+  }
+}

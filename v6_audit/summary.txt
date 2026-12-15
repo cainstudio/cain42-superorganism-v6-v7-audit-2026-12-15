@@ -1,0 +1,90 @@
+
+string_cipher_dev 16 seeds
+  G0_FROZEN_PLAIN                 0.4245  ops    1252
+  G1_EXACT_INV                    0.7344  ops     936
+  G2_REC_LAWS                     0.7474  ops     995
+  G3_META_YIELD_PRUNED            0.7734  ops    1119
+  C_HANDWRITTEN                   0.7734  ops     721
+  HAND_LAWS                       0.7760  ops     705
+  SUPPLIED_ALL                    0.7500  ops     756
+  SUPPLIED_ALL_ORDER              0.7526  ops     735
+  G2_LAWS_OFF                     0.7344  ops    1012
+  G3_NO_PRUNE                     0.7812  ops    1154
+  G3_NO_MACRO                     0.7630  ops    1111
+  G3_NO_ORDER                     0.7682  ops    1143
+  G2_PLUS_ORDER                   0.7500  ops    1183
+  G2_SOFT_REGS                    0.7786  ops    1141
+  NOINH_SAME_DRAWS                0.7474  ops     995
+  NOINH_2X_SLOT                   0.7656  ops     990
+  G0_FROZEN_PLAIN@2400            0.4609  ops    1574
+  C_HANDWRITTEN@2400              0.8177  ops     820
+  G1_EXACT_INV@2400               0.7943  ops    1053
+  G2_REC_LAWS@2400                0.7865  ops    1111
+  G0_FROZEN_PLAIN@3200            0.5052  ops    1966
+  C_HANDWRITTEN@3200              0.8385  ops     925
+  G1_EXACT_INV@3200               0.8203  ops    1179
+  G2_REC_LAWS@3200                0.8203  ops    1238
+  G0_FROZEN_PLAIN@4800            0.5521  ops    2691
+  C_HANDWRITTEN@4800              0.8620  ops    1105
+  G1_EXACT_INV@4800               0.8568  ops    1372
+  G2_REC_LAWS@4800                0.8594  ops    1429
+  G0_FROZEN_PLAIN@7200            0.5703  ops    3225
+  C_HANDWRITTEN@7200              0.8984  ops    1268
+  G1_EXACT_INV@7200               0.8854  ops    1574
+  G2_REC_LAWS@7200                0.8828  ops    1602
+  RANDOM_ORDER                    0.3906  ops    1276
+    G2_REC_LAWS - NOINH_SAME_DRAWS: +0.0000 [+0.0000, +0.0000] p=1.0000 ops x1.000
+    G3_META_YIELD_PRUNED - SUPPLIED_ALL: +0.0234 [-0.0260, +0.0677] p=0.4015 ops x1.481
+    C_HANDWRITTEN@2400 - G3_META_YIELD_PRUNED: +0.0443 [+0.0156, +0.0807] p=0.0205 ops x0.733
+    C_HANDWRITTEN@2400 - G2_REC_LAWS: +0.0703 [+0.0495, +0.0911] p=0.0001 ops x0.824
+    C_HANDWRITTEN@3200 - G3_META_YIELD_PRUNED: +0.0651 [+0.0286, +0.1094] p=0.0034 ops x0.827
+    G3_NO_PRUNE - G3_META_YIELD_PRUNED: +0.0078 [-0.0208, +0.0443] p=0.8086 ops x1.031
+    G3_NO_PRUNE - G2_REC_LAWS: +0.0339 [+0.0156, +0.0547] p=0.0078 ops x1.159
+
+bitvector_algebra_dev 16 seeds
+  G0_FROZEN_PLAIN                 0.1328  ops    1636
+  G1_EXACT_INV                    0.4948  ops    1393
+  G2_REC_LAWS                     0.5156  ops    1413
+  G3_META_YIELD_PRUNED            0.4635  ops    1726
+  C_HANDWRITTEN                   0.5182  ops    1224
+  HAND_LAWS                       0.5182  ops    1205
+  SUPPLIED_ALL                    0.5130  ops    1193
+  SUPPLIED_ALL_ORDER              0.5130  ops    1197
+  G2_LAWS_OFF                     0.5156  ops    1430
+  G3_NO_PRUNE                     0.5286  ops    1684
+  G3_NO_MACRO                     0.4635  ops    1725
+  G3_NO_ORDER                     0.4635  ops    1722
+  G2_PLUS_ORDER                   0.5156  ops    1676
+  G2_SOFT_REGS                    0.5234  ops    1665
+  NOINH_SAME_DRAWS                0.4974  ops    1447
+  NOINH_2X_SLOT                   0.4974  ops    1462
+  G0_FROZEN_PLAIN@2400            0.1745  ops    2144
+  C_HANDWRITTEN@2400              0.5859  ops    1480
+  G1_EXACT_INV@2400               0.5781  ops    1662
+  G2_REC_LAWS@2400                0.5807  ops    1668
+  G0_FROZEN_PLAIN@3200            0.1901  ops    2792
+  C_HANDWRITTEN@3200              0.6198  ops    1769
+  G1_EXACT_INV@3200               0.6276  ops    1936
+  G2_REC_LAWS@3200                0.6172  ops    1952
+  G0_FROZEN_PLAIN@4800            0.2578  ops    4009
+  C_HANDWRITTEN@4800              0.6510  ops    2282
+  G1_EXACT_INV@4800               0.6510  ops    2448
+  G2_REC_LAWS@4800                0.6432  ops    2492
+  G0_FROZEN_PLAIN@7200            0.2865  ops    5702
+  C_HANDWRITTEN@7200              0.6771  ops    2996
+  G1_EXACT_INV@7200               0.6927  ops    3159
+  G2_REC_LAWS@7200                0.7083  ops    3183
+  RANDOM_ORDER                    0.1313  ops    1640
+    G2_REC_LAWS - NOINH_SAME_DRAWS: +0.0182 [+0.0078, +0.0312] p=0.0312 ops x0.977
+    G3_META_YIELD_PRUNED - SUPPLIED_ALL: -0.0495 [-0.0859, -0.0156] p=0.0260 ops x1.447
+    C_HANDWRITTEN@2400 - G3_META_YIELD_PRUNED: +0.1224 [+0.0833, +0.1615] p=0.0001 ops x0.858
+    C_HANDWRITTEN@2400 - G2_REC_LAWS: +0.0703 [+0.0443, +0.0990] p=0.0001 ops x1.048
+    C_HANDWRITTEN@3200 - G3_META_YIELD_PRUNED: +0.1562 [+0.1198, +0.1953] p=0.0000 ops x1.025
+    G3_NO_PRUNE - G3_META_YIELD_PRUNED: +0.0651 [+0.0286, +0.1016] p=0.0075 ops x0.976
+    G3_NO_PRUNE - G2_REC_LAWS: +0.0130 [+0.0000, +0.0260] p=0.1250 ops x1.192
+
+rebuilt rows matching the published ones: 160 of 160
+string_cipher_dev {'r1': 12.0, 'r2': 0.0, 'r2_used_inherited': 0.0, 'r2_without_inheritance': 0.0, 'r2_without_inheritance_2x': 1.31, 'ops_with': 776.0, 'ops_without': 776.0, 'ops_without_2x': 1616.19, 'n_full': 14.0, 'one_primitive_inverses': 11.0, 'n_g2': 12.0, 'commutative_laws': 0.0, 'replay_matches': 1.0}
+   inverses found in the second step: [] | without inheritance: []
+bitvector_algebra_dev {'r1': 12.94, 'r2': 1.06, 'r2_used_inherited': 1.06, 'r2_without_inheritance': 0.06, 'r2_without_inheritance_2x': 0.06, 'ops_with': 373.94, 'ops_without': 402.5, 'ops_without_2x': 782.5, 'n_full': 14.0, 'one_primitive_inverses': 13.0, 'n_g2': 14.0, 'commutative_laws': 0.0, 'replay_matches': 1.0}
+   inverses found in the second step: [('bnib_add', 16), ('brotr_k', 1)] | without inheritance: [('brotr_k', 1)]

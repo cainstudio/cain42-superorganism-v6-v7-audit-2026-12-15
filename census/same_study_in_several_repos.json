@@ -1,0 +1,722 @@
+{
+"DISCOP-1": [
+"cain42-agi-rsi-superorganism-evidence-2026-12-14",
+"cain42-discop1-qualification",
+"cain42-discop2-successor-qualification",
+"cainstudio"
+],
+"DISCOP-2": [
+"cain42-discop2-successor-qualification",
+"cainstudio"
+],
+"E100": [
+"cain-42-e100-149-evidence",
+"cain-42-e100-199",
+"cain-42-rsi-evidence-inventory",
+"cain-42-rsi-milestones-e100-e199"
+],
+"E111": [
+"cain-42-evolution-evidence",
+"cain-42-new-evidence-index"
+],
+"E123": [
+"cain-42-agi-rsi-claim-audit",
+"cain-42-competitive-landscape"
+],
+"E124": [
+"cain-42-evolution-evidence",
+"cain-42-new-evidence-index",
+"cain42-agi-rsi-superorganism-evidence-2026-12-14"
+],
+"E129": [
+"cain-42-e129",
+"cain-42-early-rsi-e129-e300",
+"cain-42-rsi-milestones-e100-e199"
+],
+"E150": [
+"cain-42-e150",
+"cain-42-e150-174-evidence",
+"cain-42-rsi-evidence-inventory",
+"cain-42-study-e150-recursive-research"
+],
+"E152": [
+"cain-42-e152",
+"cain-42-study-e152-compounding-code"
+],
+"E153": [
+"cain42-agi-rsi-evidence-2026-12-14",
+"cain42-agi-rsi-superorganism-evidence-2026-12-14"
+],
+"E154": [
+"cain-42-study-e154-claude-research-phase1",
+"cain-42-study-e154-claude-research-r2",
+"cain42-agi-rsi-evidence-2026-12-14",
+"cain42-agi-rsi-superorganism-evidence-2026-12-14"
+],
+"E155": [
+"CAIN-42-Superorganism",
+"cain-42-agi-rsi-claim-audit",
+"cain-42-e155",
+"cain-42-new-evidence-index",
+"cain-42-rsi-evidence-lab",
+"cain-42-rsi-lab",
+"cain-42-rsi-negatives",
+"cain-42-study-e155-superorganism-preregistration",
+"cain-42-study-e155-superorganism-test",
+"cain42-agi-rsi-evidence-2026-12-14",
+"cain42-agi-rsi-superorganism-evidence-2026-12-14",
+"cain42-hda1-stream-v2-rsi-evidence"
+],
+"E157": [
+"cain-42-rsi-milestones-e100-e199",
+"cain-42-study-e157-research-organism"
+],
+"E161": [
+"cain-42-e161",
+"cain-42-rsi-evidence-lab"
+],
+"E172": [
+"cain-42-e172",
+"cain-42-rsi-evidence-2026-12-09"
+],
+"E175": [
+"cain-42-e175",
+"cain-42-e175-199-evidence"
+],
+"E180": [
+"cain-42-rsi-milestones-e100-e199",
+"cain-42-study-e180-prereg-chain"
+],
+"E184": [
+"cain-42-e184",
+"cain-42-study-e185-audit-of-e184",
+"cain-e185-rsi-audit"
+],
+"E185": [
+"cain-42-e185",
+"cain-42-study-e185-audit-of-e184",
+"cain-e185-rsi-audit"
+],
+"E196": [
+"cain-42-rsi-milestones-e100-e199",
+"cain-42-study-e196-adaptive-lml-gp-organism"
+],
+"E199": [
+"cain-42-e100-199",
+"cain-42-e175-199-evidence",
+"cain-42-rsi-milestones-e100-e199"
+],
+"E200": [
+"cain-42-e200-249-evidence",
+"cain-42-e200-299",
+"cain-42-rsi-evidence-inventory",
+"cain-42-rsi-milestones-e200-e299",
+"cain-42-study-e200-library-rules"
+],
+"E237": [
+"cain-42-rsi-milestones-e200-e299",
+"cain-42-study-e237-campaign",
+"cain-42-study-e237-persistent-organism"
+],
+"E247": [
+"cain-42-study-e247-code-policies",
+"cain-42-study-e247-representation-escape"
+],
+"E249": [
+"cain-42-e200-249-evidence",
+"cain-42-study-e249-graph-policies"
+],
+"E250": [
+"cain-42-e250-299-evidence",
+"cain-42-rsi-evidence-inventory",
+"cain-42-study-e250-synth-checkpoints"
+],
+"E265": [
+"cain-42-study-e265-beam-grammar",
+"cain-42-study-e265-exact-structure"
+],
+"E280": [
+"cain-42-arc-results-ledger",
+"cain-42-arc-sonnet-vs-dsl",
+"cain-42-e280",
+"cain-42-rsi-evidence-index",
+"cain-42-rsi-evidence-lab",
+"cain-42-trinity-audits"
+],
+"E281": [
+"cain-42-e281",
+"cain-42-study-e281-byzantine-oracle"
+],
+"E282": [
+"cain-42-e282",
+"cain-42-study-e282-four-oracle"
+],
+"E286": [
+"cain-42-e286",
+"cain-42-study-e286-audit-strength"
+],
+"E287": [
+"cain-42-e287",
+"cain-42-study-e287-adaptive-collusion"
+],
+"E291": [
+"cain-42-e291",
+"cain-42-study-e291-correlated-anchors"
+],
+"E295": [
+"cain-42-study-e295-complete-version-space",
+"cain-42-study-e295-index-v4"
+],
+"E296": [
+"cain-42-e296",
+"cain-42-study-e296-hypothesis-pinning"
+],
+"E298": [
+"cain-42-rsi-milestones-e200-e299",
+"cain-42-study-e298-index-v5",
+"cain-42-study-e298-pinning-depth"
+],
+"E299": [
+"cain-42-e200-299",
+"cain-42-e250-299-evidence",
+"cain-42-e299",
+"cain-42-rsi-milestones-e200-e299",
+"cain-42-study-e299-trust-boundary"
+],
+"E300": [
+"cain-42-e300-349",
+"cain-42-e300-349-evidence",
+"cain-42-early-rsi-e129-e300",
+"cain-42-new-evidence-index",
+"cain-42-rsi-evidence-inventory",
+"cain-42-rsi-milestones-e300-e349"
+],
+"E349": [
+"cain-42-e300-349",
+"cain-42-e300-349-evidence",
+"cain-42-rsi-milestones-e300-e349"
+],
+"E350": [
+"cain-42-e350-399",
+"cain-42-rsi-evidence-inventory",
+"cain-42-rsi-milestones-e350-e399"
+],
+"E356": [
+"CAIN-42-Superorganism",
+"cain-42-agi-rsi-claim-audit",
+"cain-42-e356",
+"cain-42-name-docket",
+"cain-42-rsi-evidence-lab",
+"cain-42-study-e356",
+"cain-e356-superorganism",
+"cain42-hda1-stream-v2-rsi-evidence"
+],
+"E356R": [
+"cain-42-superorganism-replication",
+"cain-e356r-replication"
+],
+"E399": [
+"cain-42-e350-399",
+"cain-42-rsi-milestones-e350-e399"
+],
+"E400": [
+"cain-42-e400-449",
+"cain-42-rsi-evidence-inventory",
+"cain-42-rsi-milestones-e400-e449"
+],
+"E408R": [
+"cain-42-study-e408r",
+"cain-e408r-shared-memory"
+],
+"E416R": [
+"cain-42-study-e416r",
+"cain-e416r-code-rsi"
+],
+"E449": [
+"cain-42-e400-449",
+"cain-42-rsi-milestones-e400-e449"
+],
+"E450": [
+"cain-42-e450-499-evidence",
+"cain-42-e450-plus",
+"cain-42-rsi-evidence-inventory",
+"cain-42-rsi-milestones-e450-e499"
+],
+"E499": [
+"cain-42-e450-499-evidence",
+"cain-42-rsi-milestones-e450-e499"
+],
+"E500": [
+"cain-42-e500-549-evidence",
+"cain-42-rsi-milestones-e500-plus"
+],
+"EXTBENCH-RSI-1": [
+"cain-42-rsi-lab",
+"cain-43-independent-reproduction",
+"cain42-rsi-papers",
+"cainstudio"
+],
+"HDA-1": [
+"cain-42-rsi-mission-2026-12-12",
+"cain42-hda1-stream-v2-rsi-evidence",
+"cain42-meta-evolution-rsi-so2-so3",
+"cain42-rsi-ho7-predictive-meta-v6"
+],
+"HO7": [
+"cain42-rsi-ho7-predictive-meta-v6",
+"cain42-rsi-ho8-v7-multimodal-rsi"
+],
+"KSR-107": [
+"cain42-ksr107",
+"cain42-ksr109"
+],
+"KSR-11": [
+"cain-42-new-evidence-index",
+"cain-ksr11-structural-rsi"
+],
+"KSR-113": [
+"cain42-rsi-papers",
+"cain43-ksr113-124",
+"cain43-rsi-kit4"
+],
+"KSR-116K": [
+"cain42-rsi-papers",
+"cain43-ksr113-124"
+],
+"KSR-14": [
+"cain-42-ksr-early-rsi",
+"cain-ksr14-scale100"
+],
+"KSR-143R": [
+"cain-42-agi-rsi-portal",
+"cain-42-ksr-lineage-71-to-81r",
+"cain-42-ksr80-forensic-reconstruction",
+"cain-42-ksr81r-blinded-novelty-review",
+"cain-42-rsi-evidence-2026-12-09",
+"cain-42-superorganism-live",
+"cain-43-independent-reproduction",
+"cain42-agi-rsi-superorganism-evidence-2026-12-14",
+"cain42-ksr81r-engine-replay",
+"cain42-ksr84",
+"cain42-rsi",
+"cain43-rsi-kit4",
+"cainstudio"
+],
+"KSR-15": [
+"cain-42-ksr-open-ended-rsi",
+"cain-ksr15-unified-frontier"
+],
+"KSR-16": [
+"cain-ksr16-freeform-ast",
+"cain42-rsi-papers"
+],
+"KSR-20": [
+"cain-42-ksr81-omega-000002015",
+"cain-ksr20-governed-rsi",
+"cain43-rsi-kit4"
+],
+"KSR-24": [
+"cain-42-compounding-engine",
+"cain-42-operational-incidents",
+"cain-ksr24-unbounded-synthesis"
+],
+"KSR-34": [
+"cain-42-ksr-open-ended-rsi",
+"cain-42-new-evidence-index",
+"cain-42-rsi-lab",
+"cain-ksr34-open-ended",
+"cain43-rsi-kit4"
+],
+"KSR-43": [
+"cain-42-compounding-engine",
+"cain-42-ksr43-compositional-compounding",
+"cain-42-rsi-compounding"
+],
+"KSR-44": [
+"cain-42-ksr44-five-operator-chain",
+"cain-42-rsi-compounding",
+"cain42-rsi-compounding"
+],
+"KSR-45": [
+"cain-42-ksr45-memory-chain",
+"cain-42-rsi-compounding"
+],
+"KSR-46": [
+"cain-42-compounding-engine",
+"cain-42-independent-review",
+"cain-42-ksr46-nonstationary-chain",
+"cain-42-rsi-compounding",
+"cain42-rsi-compounding"
+],
+"KSR-47": [
+"cain-42-compounding-engine",
+"cain-42-ksr47-hmm-adaptation",
+"cain-42-rsi-compounding"
+],
+"KSR-48": [
+"cain-42-ksr48-51-synthesis-nulls",
+"cain-42-rsi-compounding",
+"cain42-rsi-compounding"
+],
+"KSR-49": [
+"cain-42-ksr48-51-synthesis-nulls",
+"cain42-rsi-compounding"
+],
+"KSR-50": [
+"cain-42-independent-review",
+"cain-42-ksr48-51-synthesis-nulls",
+"cain42-rsi-compounding"
+],
+"KSR-52": [
+"cain-42-compounding-engine",
+"cain-42-ksr48-51-synthesis-nulls",
+"cain-42-ksr52-corpus-synthesis",
+"cain-42-rsi-compounding"
+],
+"KSR-80": [
+"cain-42-ksr-lineage-71-to-81r",
+"cain-42-ksr80-forensic-reconstruction",
+"cain-42-ksr81-omega-000002015",
+"cain42-rsi-lineage"
+],
+"KSR-81": [
+"cain-42-ksr80-forensic-reconstruction",
+"cain-42-ksr81-omega-000002015",
+"cain42-rsi-lineage"
+],
+"KSR-81R": [
+"CAIN-42-Superorganism",
+"cain-42-agi-rsi-portal",
+"cain-42-external-review-ledger",
+"cain-42-ksr-lineage-71-to-81r",
+"cain-42-ksr80-forensic-reconstruction",
+"cain-42-ksr81r-blinded-novelty-review",
+"cain-42-rsi-evidence-2026-12-09",
+"cain-42-rsi-scientist-toolbox",
+"cain-42-superorganism-live",
+"cain-43-independent-reproduction",
+"cain42-agi-rsi-superorganism-evidence-2026-12-14",
+"cain42-hda1-stream-v2-rsi-evidence",
+"cain42-ksr81r-engine-replay",
+"cain42-ksr81r-evidence",
+"cain42-ksr84",
+"cain42-meta-evolution-rsi-so2-so3",
+"cain42-public-disclosure",
+"cain42-rsi",
+"cain42-rsi-ho7-predictive-meta-v6",
+"cain42-rsi-papers",
+"cain43-rsi-kit4",
+"cainstudio"
+],
+"KSR-82": [
+"cain42-ksr92",
+"cain42-rsi-lineage"
+],
+"KSR-83": [
+"cain-42-independent-review",
+"cain-verify-public",
+"cain42-ksr83",
+"cain42-public-disclosure",
+"cain42-rsi",
+"cain42-rsi-charts",
+"cain42-rsi-datasets",
+"cain42-rsi-lineage",
+"cain42-rsi-portal",
+"cain42-rsi-repair-ceiling",
+"cain42-rsi-toolbox"
+],
+"KSR-84": [
+"cain42-ksr81r-engine-replay",
+"cain42-ksr84",
+"cain42-ksr85",
+"cain42-ksr88",
+"cain42-rsi",
+"cain42-rsi-repair-ceiling"
+],
+"KSR-84R": [
+"cain-43-independent-reproduction",
+"cain42-ksr81r-engine-replay"
+],
+"KSR-85": [
+"cain42-ksr85",
+"cain42-ksr86",
+"cain42-ksr87",
+"cain42-rsi",
+"cain42-rsi-repair-ceiling"
+],
+"KSR-86": [
+"cain42-ksr86",
+"cain42-rsi",
+"cain42-rsi-datasets",
+"cain42-rsi-repair-ceiling"
+],
+"KSR-87": [
+"cain42-ksr87",
+"cain42-ksr88",
+"cain42-rsi"
+],
+"KSR-88": [
+"cain42-ksr87",
+"cain42-ksr88",
+"cain42-ksr92"
+],
+"KSR-89": [
+"cain42-ksr89",
+"cain42-ksr90"
+],
+"KSR-90": [
+"cain42-ksr90",
+"cain42-ksr91",
+"cain42-rsi-claims"
+],
+"KSR-91": [
+"cain42-ksr91",
+"cain42-ksr92"
+],
+"KSR-92": [
+"CAIN-42-Superorganism",
+"cain-42-independent-review",
+"cain-verify-public",
+"cain42-ksr92",
+"cain42-public-disclosure",
+"cain43-rsi-kit4"
+],
+"KSR1": [
+"cain-42-ksr1",
+"cain-42-study-ksr1-real-code-repair-process"
+],
+"KSR11": [
+"cain-42-ksr11",
+"cain-42-study-ksr11-structural-rsi-breakthrough",
+"cain-ksr11-structural-rsi"
+],
+"KSR11S": [
+"cain-42-ksr11s",
+"cain-42-study-ksr11s-structural-discovery"
+],
+"KSR11T": [
+"cain-42-ksr11t",
+"cain-42-study-ksr11t-composition-aware"
+],
+"KSR12": [
+"cain-42-ksr12",
+"cain-42-study-ksr12-recursive-discovery-compounding",
+"cain-ksr12-recursive-compounding"
+],
+"KSR13": [
+"cain-42-ksr13",
+"cain-42-ksr13-bounded",
+"cain-42-study-ksr13",
+"cain-42-study-ksr13-structural-selection",
+"cain-ksr13-bounded-rsi"
+],
+"KSR14": [
+"cain-42-ksr14",
+"cain-42-ksr14-scale100",
+"cain-42-study-ksr14-ensemble-controlled",
+"cain-42-study-ksr14-scale100-bounded-rsi",
+"cain-ksr14-scale100"
+],
+"KSR15": [
+"cain-42-ksr15-frontier",
+"cain-42-study-ksr15-unified-frontier-rsi",
+"cain-ksr15-unified-frontier"
+],
+"KSR16": [
+"cain-42-ksr16-ast-rsi",
+"cain-42-study-ksr16-freeform-ast-rsi",
+"cain-ksr16-freeform-ast"
+],
+"KSR17": [
+"cain-42-ksr17-supreme",
+"cain-42-study-ksr17-meta-ast-rsi",
+"cain-ksr17-meta-ast"
+],
+"KSR18": [
+"cain-42-ksr18-supreme",
+"cain-42-study-ksr18-external-task-bank",
+"cain-ksr18-task-bank"
+],
+"KSR19": [
+"cain-42-ksr19",
+"cain-42-ksr19-audit"
+],
+"KSR2": [
+"cain-42-ksr2",
+"cain-42-study-ksr2-keystone-supreme-rsi-evolution",
+"cain-ksr2-keystone-rsi"
+],
+"KSR20": [
+"cain-42-study-ksr20",
+"cain-ksr20-governed-rsi"
+],
+"KSR21": [
+"cain-42-ksr21",
+"cain-42-study-ksr21-supreme-meta-improver",
+"cain-ksr21-meta-improver"
+],
+"KSR22": [
+"cain-42-ksr22",
+"cain-42-study-ksr22",
+"cain-ksr22-ultimate-rsi"
+],
+"KSR23": [
+"cain-42-ksr23",
+"cain-42-study-ksr23",
+"cain-ksr23-trinity-verified"
+],
+"KSR24": [
+"cain-42-ksr24",
+"cain-42-operational-incidents",
+"cain-42-study-ksr24-unbounded-synthesis-rsi",
+"cain-ksr24-unbounded-synthesis"
+],
+"KSR25": [
+"cain-42-ksr25",
+"cain-42-study-ksr25",
+"cain-ksr25-latent-subgoal"
+],
+"KSR25L": [
+"cain-42-ksr25l",
+"cain-42-study-ksr25l-long-horizon-memory-rsi",
+"cain-ksr25l-long-horizon"
+],
+"KSR25M": [
+"cain-42-ksr25m",
+"cain-42-study-ksr25m-memory-retention-rsi",
+"cain-ksr25m-retention"
+],
+"KSR25X": [
+"cain-42-ksr25x",
+"cain-42-study-ksr25x-bridge-disjoint-audit",
+"cain-ksr25x-bridge-audit"
+],
+"KSR26": [
+"cain-42-ksr26",
+"cain-ksr26-model-miners"
+],
+"KSR28": [
+"cain-42-ksr28",
+"cain-42-study-ksr28",
+"cain-ksr28-governed-memory"
+],
+"KSR3": [
+"cain-42-ksr3",
+"cain-42-study-ksr3-proofloop-falsework-keystone-rsi"
+],
+"KSR34": [
+"cain-42-ksr34",
+"cain-42-study-ksr34",
+"cain-ksr34-open-ended"
+],
+"KSR4": [
+"cain-42-ksr4",
+"cain-42-study-ksr4-live-llm-trinity-rsi"
+],
+"KSR48": [
+"cain-42-ksr48-51-synthesis-nulls",
+"cain42-evidence-ksr48-hmm"
+],
+"KSR5": [
+"cain-42-ksr5",
+"cain-42-ksr5-audit",
+"cain-42-study-ksr5-witness-provenance-audit"
+],
+"KSR7": [
+"cain-42-ksr7",
+"cain-ksr7-recursive-ascent"
+],
+"KSR8": [
+"cain-42-ksr8",
+"cain-42-study-ksr8-supreme-trinity-agi-rsi",
+"cain-ksr8-trinity-rsi"
+],
+"KSR81R": [
+"CAIN-42-Superorganism",
+"cain-42-agi-rsi-portal",
+"cain-42-ksr-lineage-71-to-81r",
+"cain-42-ksr80-forensic-reconstruction",
+"cain-42-ksr81r-blinded-novelty-review",
+"cain-42-rsi-evidence-2026-12-09",
+"cain-42-superorganism-live",
+"cain-43-independent-reproduction",
+"cain42-ksr81r-engine-replay",
+"cain42-ksr81r-evidence",
+"cain42-ksr84",
+"cain42-rsi"
+],
+"KSR92": [
+"CAIN-42-Superorganism",
+"cain42-ksr92"
+],
+"KSR9D": [
+"cain-42-ksr9d",
+"cain-42-study-ksr9d-gate-diagnostic"
+],
+"KSR9E": [
+"cain-42-ksr9e",
+"cain-42-study-ksr9e-reuse-generation"
+],
+"KSR9F": [
+"cain-42-ksr9f",
+"cain-42-study-ksr9f-shift-boundary"
+],
+"KSR9G": [
+"cain-42-ksr9g",
+"cain-42-study-ksr9g-calibrated-transfer"
+],
+"KSR9H": [
+"cain-42-ksr9h",
+"cain-42-study-ksr9h-powered-calibration"
+],
+"KSR9I": [
+"cain-42-ksr9i",
+"cain-42-study-ksr9i-mismatch-control"
+],
+"LIB-2": [
+"cain42-discop1-qualification",
+"cain42-discop2-successor-qualification",
+"cainstudio"
+],
+"LINEAGE-1": [
+"cain-42-master-evidence",
+"cain42-agi-rsi-evidence-2026-12-14",
+"cain42-rsi-bench-lineage1-2026-12-14",
+"cain42-rsi-lineage1-2026-12-14",
+"cain42-rsi-lineage1-stage2b-2026-12-14",
+"cain42-rsi-lineage2-2026-12-15"
+],
+"LINEAGE-2": [
+"cain42-agi-rsi-evidence-2026-12-14",
+"cain42-rsi-lineage1-2026-12-14",
+"cain42-rsi-lineage1-stage2b-2026-12-14",
+"cain42-rsi-lineage2-2026-12-15",
+"cain42-rsi-lineage3-2026-12-15"
+],
+"LINEAGE-3": [
+"cain42-agi-rsi-evidence-2026-12-14",
+"cain42-rsi-lineage1-2026-12-14",
+"cain42-rsi-lineage2-2026-12-15",
+"cain42-rsi-lineage3-2026-12-15"
+],
+"LINEAGE1": [
+"cain42-rsi-bench-lineage1-2026-12-14",
+"cain42-rsi-lineage1-2026-12-14",
+"cain42-rsi-lineage1-stage2b-2026-12-14"
+],
+"LINEAGE3": [
+"cain42-rsi-lineage3-2026-12-15",
+"cain42-rsi-post-lineage3-forensics-2026-12-15"
+],
+"RSI-SO-1": [
+"cain42-hda1-stream-v2-rsi-evidence",
+"cain42-meta-evolution-rsi-so2-so3"
+],
+"RSI-SO-2": [
+"cain-42-meta-evolution-2026-12-12",
+"cain42-agi-rsi-evidence-2026-12-14",
+"cain42-agi-rsi-superorganism-evidence-2026-12-14",
+"cain42-meta-evolution-rsi-so2-so3",
+"cainstudio"
+]
+}

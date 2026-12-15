@@ -1,0 +1,98 @@
+
+string_cipher_dev 12 seeds
+  G0_FROZEN_PLAIN                 0.4051  ops    1192
+  G2_LAW_COMPILE_R2               0.7431  ops     881
+  G3_SOFT_EB_YIELD                0.7685  ops     866
+  G4_META_CANON_MACROS            0.7824  ops     916
+  C_HANDWRITTEN                   0.7569  ops     740
+  V6_REAL_G2                      0.7454  ops     924
+  V6_REAL_G3                      0.7593  ops     974
+  G2_WITHOUT_INHERITED_INVERSES   0.7616  ops     836
+  G4_WITHOUT_MACROS               0.7847  ops     897
+  SUPPLIED_ALL                    0.7546  ops     757
+  SUPPLIED_ALL_ORDER              0.7546  ops     787
+  HAND_LAWS                       0.7731  ops     723
+  C_HANDWRITTEN@2300              0.8426  ops     839
+  G2_LAW_COMPILE_R2@2300          0.7847  ops    1000
+  G3_SOFT_EB_YIELD@2300           0.8403  ops     959
+  C_HANDWRITTEN@3000              0.8542  ops     925
+  G2_LAW_COMPILE_R2@3000          0.8032  ops    1127
+  G3_SOFT_EB_YIELD@3000           0.8611  ops    1043
+    G2_LAW_COMPILE_R2 - G2_WITHOUT_INHERITED_INVERSES: -0.0185 [-0.0324, -0.0046] p=0.0781 ops x1.054
+    G3_SOFT_EB_YIELD - V6_REAL_G3: +0.0093 [-0.0278, +0.0532] p=0.7891 ops x0.890
+    G3_SOFT_EB_YIELD - V6_REAL_G2: +0.0231 [+0.0069, +0.0394] p=0.0391 ops x0.938
+    G2_LAW_COMPILE_R2 - V6_REAL_G2: -0.0023 [-0.0069, +0.0000] p=1.0000 ops x0.954
+    G3_SOFT_EB_YIELD - SUPPLIED_ALL: +0.0139 [-0.0023, +0.0301] p=0.1875 ops x1.145
+    SUPPLIED_ALL_ORDER - G3_SOFT_EB_YIELD: -0.0139 [-0.0301, +0.0023] p=0.1875 ops x0.908
+    C_HANDWRITTEN@2300 - G3_SOFT_EB_YIELD: +0.0741 [+0.0417, +0.1134] p=0.0020 ops x0.968
+    C_HANDWRITTEN@2300 - G4_META_CANON_MACROS: +0.0602 [+0.0278, +0.1019] p=0.0020 ops x0.915
+    C_HANDWRITTEN@3000 - G4_META_CANON_MACROS: +0.0718 [+0.0347, +0.1157] p=0.0020 ops x1.009
+    G4_META_CANON_MACROS - G4_WITHOUT_MACROS: -0.0023 [-0.0069, +0.0000] p=1.0000 ops x1.022
+
+bitvector_algebra_dev 12 seeds
+  G0_FROZEN_PLAIN                 0.1505  ops    1514
+  G2_LAW_COMPILE_R2               0.5116  ops    1218
+  G3_SOFT_EB_YIELD                0.5116  ops    1270
+  G4_META_CANON_MACROS            0.5116  ops    1306
+  C_HANDWRITTEN                   0.4838  ops    1175
+  V6_REAL_G2                      0.5093  ops    1283
+  V6_REAL_G3                      0.4560  ops    1512
+  G2_WITHOUT_INHERITED_INVERSES   0.4815  ops    1263
+  G4_WITHOUT_MACROS               0.5162  ops    1285
+  SUPPLIED_ALL                    0.5116  ops    1134
+  SUPPLIED_ALL_ORDER              0.5116  ops    1190
+  HAND_LAWS                       0.4954  ops    1158
+  C_HANDWRITTEN@2300              0.5741  ops    1443
+  G2_LAW_COMPILE_R2@2300          0.5625  ops    1481
+  G3_SOFT_EB_YIELD@2300           0.5671  ops    1529
+  C_HANDWRITTEN@3000              0.6204  ops    1687
+  G2_LAW_COMPILE_R2@3000          0.5972  ops    1743
+  G3_SOFT_EB_YIELD@3000           0.5995  ops    1793
+    G2_LAW_COMPILE_R2 - G2_WITHOUT_INHERITED_INVERSES: +0.0301 [+0.0093, +0.0486] p=0.0312 ops x0.965
+    G3_SOFT_EB_YIELD - V6_REAL_G3: +0.0556 [+0.0324, +0.0764] p=0.0029 ops x0.840
+    G3_SOFT_EB_YIELD - V6_REAL_G2: +0.0023 [-0.0116, +0.0139] p=1.0000 ops x0.990
+    G2_LAW_COMPILE_R2 - V6_REAL_G2: +0.0023 [+0.0000, +0.0069] p=1.0000 ops x0.949
+    G3_SOFT_EB_YIELD - SUPPLIED_ALL: +0.0000 [-0.0162, +0.0139] p=1.0000 ops x1.120
+    SUPPLIED_ALL_ORDER - G3_SOFT_EB_YIELD: +0.0000 [-0.0139, +0.0162] p=1.0000 ops x0.937
+    C_HANDWRITTEN@2300 - G3_SOFT_EB_YIELD: +0.0625 [+0.0370, +0.0856] p=0.0020 ops x1.136
+    C_HANDWRITTEN@2300 - G4_META_CANON_MACROS: +0.0625 [+0.0394, +0.0856] p=0.0020 ops x1.105
+    C_HANDWRITTEN@3000 - G4_META_CANON_MACROS: +0.1088 [+0.0810, +0.1389] p=0.0010 ops x1.292
+    G4_META_CANON_MACROS - G4_WITHOUT_MACROS: -0.0046 [-0.0139, +0.0046] p=0.6250 ops x1.016
+
+graph_state_dev 12 seeds
+  G0_FROZEN_PLAIN                 0.2639  ops    1371
+  G2_LAW_COMPILE_R2               0.6134  ops    1022
+  G3_SOFT_EB_YIELD                0.6551  ops    1076
+  G4_META_CANON_MACROS            0.6574  ops    1127
+  C_HANDWRITTEN                   0.6065  ops     960
+  V6_REAL_G2                      0.6181  ops    1108
+  V6_REAL_G3                      0.6111  ops    1294
+  G2_WITHOUT_INHERITED_INVERSES   0.6134  ops    1034
+  G4_WITHOUT_MACROS               0.6597  ops    1103
+  SUPPLIED_ALL                    0.6134  ops     926
+  SUPPLIED_ALL_ORDER              0.6505  ops     981
+  HAND_LAWS                       0.6111  ops     947
+  C_HANDWRITTEN@2300              0.6852  ops    1182
+  G2_LAW_COMPILE_R2@2300          0.7292  ops    1226
+  G3_SOFT_EB_YIELD@2300           0.7338  ops    1266
+  C_HANDWRITTEN@3000              0.7963  ops    1352
+  G2_LAW_COMPILE_R2@3000          0.7963  ops    1391
+  G3_SOFT_EB_YIELD@3000           0.7778  ops    1435
+    G2_LAW_COMPILE_R2 - G2_WITHOUT_INHERITED_INVERSES: +0.0000 [+0.0000, +0.0000] p=1.0000 ops x0.988
+    G3_SOFT_EB_YIELD - V6_REAL_G3: +0.0440 [+0.0093, +0.0764] p=0.0430 ops x0.831
+    G3_SOFT_EB_YIELD - V6_REAL_G2: +0.0370 [+0.0139, +0.0602] p=0.0234 ops x0.971
+    G2_LAW_COMPILE_R2 - V6_REAL_G2: -0.0046 [-0.0185, +0.0093] p=0.7656 ops x0.922
+    G3_SOFT_EB_YIELD - SUPPLIED_ALL: +0.0417 [+0.0231, +0.0625] p=0.0039 ops x1.162
+    SUPPLIED_ALL_ORDER - G3_SOFT_EB_YIELD: -0.0046 [-0.0116, +0.0000] p=0.5000 ops x0.911
+    C_HANDWRITTEN@2300 - G3_SOFT_EB_YIELD: +0.0301 [+0.0023, +0.0579] p=0.0977 ops x1.098
+    C_HANDWRITTEN@2300 - G4_META_CANON_MACROS: +0.0278 [-0.0046, +0.0602] p=0.1797 ops x1.049
+    C_HANDWRITTEN@3000 - G4_META_CANON_MACROS: +0.1389 [+0.1088, +0.1690] p=0.0005 ops x1.200
+    G4_META_CANON_MACROS - G4_WITHOUT_MACROS: -0.0023 [-0.0069, +0.0000] p=1.0000 ops x1.022
+
+rebuilt rows matching the published ones: 180 of 180
+string_cipher_dev {'r2': 3.0, 'r2_used_inherited': 1.0, 'r2_without': 4.0, 'n_law_compiled': 9.0, 'n_g2': 12.0, 'one_operator_inverses': 11.0, 'n_full': 14.0, 'macros': 2.17, 'cap': 52.0}
+   inverses found in the second step: [('prepend', 12), ('append', 12), ('wrap_rev', 12)] | without inheritance: [('caesar', 12), ('prepend', 12), ('append', 12), ('wrap_rev', 12)]
+bitvector_algebra_dev {'r2': 1.0, 'r2_used_inherited': 1.0, 'r2_without': 0.0, 'n_law_compiled': 13.0, 'n_g2': 14.0, 'one_operator_inverses': 13.0, 'n_full': 14.0, 'macros': 2.08, 'cap': 50.83}
+   inverses found in the second step: [('bnib_add', 12)] | without inheritance: []
+graph_state_dev {'r2': 1.0, 'r2_used_inherited': 1.0, 'r2_without': 1.0, 'n_law_compiled': 15.0, 'n_g2': 16.0, 'one_operator_inverses': 15.0, 'n_full': 16.0, 'macros': 2.25, 'cap': 51.42}
+   inverses found in the second step: [('edge_add', 12)] | without inheritance: [('edge_add', 12)]

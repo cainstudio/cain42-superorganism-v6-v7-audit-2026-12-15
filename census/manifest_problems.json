@@ -1,0 +1,577 @@
+[
+{
+"repo": "cain-42-agentic-75",
+"manifest": "evidence/agentic-75-paradigm-2026-11-13/SHA256SUMS",
+"match": 3,
+"mismatch": [
+"CANONICAL-DEFINITION.md"
+],
+"missing": []
+},
+{
+"repo": "cain-42-agentic75-evidence",
+"manifest": "bundles/agentic-75-paradigm-2026-11-13/SHA256SUMS",
+"match": 3,
+"mismatch": [
+"CANONICAL-DEFINITION.md"
+],
+"missing": []
+},
+{
+"repo": "cain-42-huggingface-space",
+"manifest": "static/open-source/SHA256SUMS",
+"match": 0,
+"mismatch": [],
+"missing": [
+"falsework-0.1.0.tar.gz",
+"proofloop-0.1.0.tar.gz",
+"proofloop-verify-0.1.0.tar.gz",
+"falsework-0.1.0.zip",
+"proofloop-0.1.0.zip",
+"proofloop-verify-0.1.0.zip",
+"falsework-0.1.0-py3-none-any.whl",
+"proofloop-0.1.0-py3-none-any.whl",
+"proofloop_verify-0.1.0-py3-none-any.whl"
+]
+},
+{
+"repo": "cain-42-ksr81-omega-000002015",
+"manifest": "MANIFEST.sha256",
+"match": 6,
+"mismatch": [],
+"missing": [
+"GOVERNANCE.json",
+"KSR81_CONTROL_RESULTS.json",
+"KSR81_EXECUTION_LEDGER.json",
+"KSR81_EXECUTIVE_SUMMARY.md",
+"KSR81_EXTERNAL_REVIEW_PACKAGE/CANDIDATES.json",
+"KSR81_EXTERNAL_REVIEW_PACKAGE/FROZEN_GRAMMAR.json",
+"KSR81_EXTERNAL_REVIEW_PACKAGE/REVIEW_INSTRUCTIONS.md",
+"KSR81_FAILURE_ANALYSIS.md",
+"KSR81_GENERATION_HISTORY.json",
+"KSR81_INDEX.md",
+"KSR81_POWER_ANALYSIS.md",
+"KSR81_PREREGISTRATION.json",
+"KSR81_PREREGISTRATION.md",
+"KSR81_PRIMITIVE_REGISTRY.json",
+"KSR81_PUBLICATION_STATUS.json",
+"KSR81_RAW_RESULTS/COMPUTE_MATCHED_NONRECURSIVE.json",
+"KSR81_RAW_RESULTS/FIRST_ORDER_ONLY.json",
+"KSR81_RAW_RESULTS/FROZEN_META.json",
+"KSR81_RAW_RESULTS/FULL_RECURSIVE_META.json",
+"KSR81_RAW_RESULTS/HUMAN_DESIGNED_META.json",
+"KSR81_RAW_RESULTS/NO_FAILURE_DIAGNOSIS.json",
+"KSR81_RAW_RESULTS/NO_INHERITANCE.json",
+"KSR81_RAW_RESULTS/NO_META.json",
+"KSR81_RAW_RESULTS/OBJECT_KNOWLEDGE_ONLY.json",
+"KSR81_RAW_RESULTS/RANDOM_META_CHANGE.json",
+"KSR81_RAW_RESULTS/README.md",
+"KSR81_RAW_RESULTS/RESET_META.json",
+"KSR81_RAW_RESULTS/SHUFFLED_FAILURE_MEMORY.json",
+"KSR81_RAW_RESULTS/STRATEGY_KNOWLEDGE_ONLY.json",
+"KSR81_REPRODUCE.md",
+"KSR81_TECHNICAL_NOTE.md",
+"KSR81_VERIFICATION_REPORT.json",
+"KSR81_VERIFICATION_REPORT.md",
+"PROGRESS.md",
+"__pycache__/verify_ksr81_offline.cpython-314.pyc",
+"confirm/confirm.log",
+"diagnosis/KSR81_COMPUTE_PROFILE.json",
+"diagnosis/KSR81_DIAGNOSIS.md",
+"diagnosis/ksr80_profile.json",
+"diagnosis/ksr80_recompute.json",
+"pilot/lineages.json",
+"pilot2/lineages.json",
+"prereg_sha256.txt",
+"raw/lineages.json",
+"superseded_concurrent_session_0323/KSR81_BLOCKERS.md",
+"superseded_concurrent_session_0323/KSR81_FINAL_REPORT.md",
+"superseded_concurrent_session_0323/README.md",
+"superseded_concurrent_session_0323/checkpoints/seed_0.json",
+"superseded_concurrent_session_0323/checkpoints/seed_1.json",
+"superseded_concurrent_session_0323/checkpoints/seed_2.json",
+"superseded_concurrent_session_0323/final/held.json",
+"superseded_concurrent_session_0323/preregistration.json",
+"superseded_concurrent_session_0323/preregistration.sha256",
+"superseded_concurrent_session_0323/raw_rows.json",
+"superseded_concurrent_session_0323/result.json",
+"superseded_concurrent_session_0323/statistics.json",
+"superseded_concurrent_session_0323/summary.json",
+"verify_ksr81_offline.py"
+]
+},
+{
+"repo": "cain-42-proof-carrying-agency",
+"manifest": "evidence/proof-fabric/history/2026-09-28T124356Z/CAIN42_EVIDENCE_PACK.zip.sha256",
+"match": 0,
+"mismatch": [],
+"missing": [
+"CAIN42_EVIDENCE_PACK.zip"
+]
+},
+{
+"repo": "cain-42-proof-carrying-agency",
+"manifest": "evidence/proof-fabric/history/2026-09-28T174846Z/CAIN42_EVIDENCE_PACK.zip.sha256",
+"match": 0,
+"mismatch": [],
+"missing": [
+"CAIN42_EVIDENCE_PACK.zip"
+]
+},
+{
+"repo": "cain-42-proof-carrying-agency",
+"manifest": "evidence/proof-fabric/history/2026-09-29T024007Z/CAIN42_EVIDENCE_PACK.zip.sha256",
+"match": 0,
+"mismatch": [],
+"missing": [
+"CAIN42_EVIDENCE_PACK.zip"
+]
+},
+{
+"repo": "cain-42-proof-carrying-agency",
+"manifest": "evidence/proof-fabric/history/2026-09-28T125432Z/CAIN42_EVIDENCE_PACK.zip.sha256",
+"match": 0,
+"mismatch": [],
+"missing": [
+"CAIN42_EVIDENCE_PACK.zip"
+]
+},
+{
+"repo": "cain-42-proof-carrying-agency",
+"manifest": "evidence/auditor-kit/8.3.0/cain42-auditor-kit-8.3.0.zip.sha256",
+"match": 0,
+"mismatch": [],
+"missing": [
+"cain42-auditor-kit-8.3.0.zip"
+]
+},
+{
+"repo": "cain-42-proof-carrying-agency",
+"manifest": "evidence/auditor-kit/8.3.2/cain42-auditor-kit-8.3.2.zip.sha256",
+"match": 0,
+"mismatch": [],
+"missing": [
+"cain42-auditor-kit-8.3.2.zip"
+]
+},
+{
+"repo": "cain-42-proof-carrying-agency",
+"manifest": "evidence/auditor-kit/8.0.1/cain42-auditor-kit-8.0.1.zip.sha256",
+"match": 0,
+"mismatch": [],
+"missing": [
+"cain42-auditor-kit-8.0.1.zip"
+]
+},
+{
+"repo": "cain-42-proof-carrying-agency",
+"manifest": "evidence/auditor-kit/8.3.1/cain42-auditor-kit-8.3.1.zip.sha256",
+"match": 0,
+"mismatch": [],
+"missing": [
+"cain42-auditor-kit-8.3.1.zip"
+]
+},
+{
+"repo": "cain-42-proof-carrying-agency",
+"manifest": "evidence/auditor-kit/8.1.0/cain42-auditor-kit-8.1.0.zip.sha256",
+"match": 0,
+"mismatch": [],
+"missing": [
+"cain42-auditor-kit-8.1.0.zip"
+]
+},
+{
+"repo": "cain-42-proof-carrying-agency",
+"manifest": "evidence/auditor-kit/8.0.0/cain42-auditor-kit-8.0.0.zip.sha256",
+"match": 0,
+"mismatch": [],
+"missing": [
+"cain42-auditor-kit-8.0.0.zip"
+]
+},
+{
+"repo": "cain-42-rsi-mission-2026-12-12",
+"manifest": "CAIN42_RSI_2026-12-12/SHA256SUMS.txt",
+"match": 51,
+"mismatch": [
+"EVIDENCE_COMMIT.json",
+"PUBLICATION_MANIFEST.json"
+],
+"missing": []
+},
+{
+"repo": "cain-42-vagi-agents",
+"manifest": "evidence/vagi-suite-2026-11-18/SHA256SUMS",
+"match": 10,
+"mismatch": [],
+"missing": [
+"shift.py",
+"suite.py"
+]
+},
+{
+"repo": "cain-42-vagi-agents",
+"manifest": "evidence/vagi-model-arm-2026-11-18/SHA256SUMS",
+"match": 14,
+"mismatch": [],
+"missing": [
+"vagi_suite/__init__.py",
+"vagi_suite/__pycache__/__init__.cpython-314.pyc",
+"vagi_suite/__pycache__/model_arm.cpython-314.pyc",
+"vagi_suite/__pycache__/suite.cpython-314.pyc",
+"vagi_suite/model_arm.py",
+"vagi_suite/suite.py"
+]
+},
+{
+"repo": "cain-42-verifier-kits",
+"manifest": "omega-publication-seals/SHA256SUMS",
+"match": 21,
+"mismatch": [
+"INDEX.json",
+"seals/e129-rsi-2026-11-21.json",
+"seals/e130-rsi-2026-11-21.json",
+"seals/e131-rsi-2026-11-21.json",
+"seals/e132-rsi-2026-11-21.json",
+"seals/e135-rsi-2026-11-21.json",
+"seals/e136-rsi-2026-11-21.json",
+"seals/e95-recursive-intelligence-2026-11-18.json"
+],
+"missing": []
+},
+{
+"repo": "cain-43-independent-reproduction",
+"manifest": "external_reproductions/2026-12-15-darla-brown/Darla_Brown_DIGEST.sha256",
+"match": 0,
+"mismatch": [],
+"missing": [
+"results/reproduction/RUN_MANIFEST.json",
+"results/reproduction/seed_1000.json",
+"results/reproduction/seed_1001.json",
+"results/reproduction/seed_1002.json",
+"results/reproduction/seed_1003.json",
+"results/reproduction/seed_1004.json",
+"results/reproduction/seed_1005.json",
+"results/reproduction/seed_1006.json",
+"results/reproduction/seed_1007.json",
+"results/reproduction/seed_1008.json",
+"results/reproduction/seed_1009.json",
+"results/reproduction/seed_1010.json",
+"results/reproduction/seed_1011.json",
+"results/reproduction/seed_1012.json",
+"results/reproduction/seed_1013.json",
+"results/reproduction/seed_1014.json",
+"results/reproduction/seed_1015.json",
+"results/reproduction/seed_1016.json",
+"results/reproduction/seed_1017.json",
+"results/reproduction/seed_1018.json",
+"results/reproduction/seed_1019.json",
+"results/reproduction/seed_1020.json",
+"results/reproduction/seed_1021.json",
+"results/reproduction/seed_1022.json",
+"results/reproduction/seed_1023.json",
+"results/reproduction/seed_1024.json",
+"results/reproduction/seed_1025.json",
+"results/reproduction/seed_1026.json",
+"results/reproduction/seed_1027.json",
+"results/reproduction/seed_1028.json",
+"results/reproduction/seed_1029.json",
+"results/reproduction/seed_1030.json",
+"results/reproduction/seed_1031.json",
+"results/reproduction/seed_1032.json",
+"results/reproduction/seed_1033.json",
+"results/reproduction/seed_1034.json",
+"results/reproduction/seed_1035.json",
+"results/reproduction/seed_1036.json",
+"results/reproduction/seed_1037.json",
+"results/reproduction/seed_1038.json",
+"results/reproduction/seed_1039.json",
+"results/EVALUATION.json",
+"results/ATTESTATION.json",
+"results/REPRODUCTION_REPORT.md",
+"results/run.log",
+"results/evaluate.log",
+"results/verify_frozen.log",
+"results/adversarial.log",
+"results/environment.txt",
+"results/termux_patch.diff",
+"results/DIGEST.sha256"
+]
+},
+{
+"repo": "cain-43-independent-reproduction",
+"manifest": "spec/PACKAGE_MANIFEST.sha256",
+"match": 165,
+"mismatch": [
+"README.md",
+"STATUS.json"
+],
+"missing": [
+"results/internal_cleanroom/logs/adversarial.log",
+"results/internal_cleanroom/logs/evaluate.log",
+"results/internal_cleanroom/logs/verify_frozen.log"
+]
+},
+{
+"repo": "cain42-agi-rsi-evidence-2026-12-14",
+"manifest": "evidence-lineage1/CAIN42_RSI_LINEAGE1_2026-12-14/SHA256SUMS.txt",
+"match": 10,
+"mismatch": [],
+"missing": [
+"SIGNING_PUBLIC_KEY.pem"
+]
+},
+{
+"repo": "cain42-agi-rsi-superorganism-evidence-2026-12-14",
+"manifest": "vault/CAIN42_RSI_INH1_INHERITANCE_SHIFT_2026-12-13/SHA256SUMS.txt",
+"match": 6,
+"mismatch": [],
+"missing": [
+"RSI_INH1_RESULTS.json"
+]
+},
+{
+"repo": "cain42-agi-rsi-superorganism-evidence-2026-12-14",
+"manifest": "vault/CAIN42_RSI_META3_2_ROBUST_STREAMING_2026-12-13/SHA256SUMS.txt",
+"match": 16,
+"mismatch": [],
+"missing": [
+"META3_2_ROWS.json",
+"META3_2_TASKS.json"
+]
+},
+{
+"repo": "cain42-agi-rsi-superorganism-evidence-2026-12-14",
+"manifest": "vault/CAIN42_RSI_REL4_2026-12-14/SHA256SUMS.txt",
+"match": 13,
+"mismatch": [],
+"missing": [
+"CHECKPOINT.jsonl",
+"CHECKPOINT_ATTEMPT1_INVALID.jsonl",
+"REL4_RESULTS.json",
+"SIGNING_PUBLIC_KEY.pem"
+]
+},
+{
+"repo": "cain42-agi-rsi-superorganism-evidence-2026-12-14",
+"manifest": "vault/CAIN42_RSI_PGI4_LONG_BAND_2026-12-13/SHA256SUMS.txt",
+"match": 8,
+"mismatch": [],
+"missing": [
+"RSI_PGI4_RESULTS.json"
+]
+},
+{
+"repo": "cain42-agi-rsi-superorganism-evidence-2026-12-14",
+"manifest": "vault/CAIN42_RSI_PGI4R_THRESHOLD_LONG_BAND_2026-12-13/SHA256SUMS.txt",
+"match": 7,
+"mismatch": [],
+"missing": [
+"RSI_PGI4_RESULTS.json"
+]
+},
+{
+"repo": "cain42-agi-rsi-superorganism-evidence-2026-12-14",
+"manifest": "vault/CAIN42_RSI_BOUND7_HYBRID_2026-12-14/SHA256SUMS.txt",
+"match": 12,
+"mismatch": [],
+"missing": [
+"BOUND7_RESULTS.json",
+"CHECKPOINT.jsonl",
+"SIGNING_PUBLIC_KEY.pem"
+]
+},
+{
+"repo": "cain42-agi-rsi-superorganism-evidence-2026-12-14",
+"manifest": "vault/CAIN42_RSI_HO8_V7_2026-12-12/SHA256SUMS.txt",
+"match": 28,
+"mismatch": [],
+"missing": [
+"V7_SIGNING_PUBLIC_KEY.pem"
+]
+},
+{
+"repo": "cain42-agi-rsi-superorganism-evidence-2026-12-14",
+"manifest": "vault/CAIN42_RSI_LINEAGE1_2026-12-14/SHA256SUMS.txt",
+"match": 10,
+"mismatch": [],
+"missing": [
+"SIGNING_PUBLIC_KEY.pem"
+]
+},
+{
+"repo": "cain42-agi-rsi-superorganism-evidence-2026-12-14",
+"manifest": "vault/CAIN42_RSI_PGI1_PRIOR_INDUCTION_2026-12-13/SHA256SUMS.txt",
+"match": 6,
+"mismatch": [],
+"missing": [
+"RSI_PGI1_RESULTS.json"
+]
+},
+{
+"repo": "cain42-discop1-qualification",
+"manifest": "frozen/supplement/FROZEN_BEFORE_RUN.sha256",
+"match": 0,
+"mismatch": [],
+"missing": [
+"supplement/libdiag.py",
+"supplement/matrix.py"
+]
+},
+{
+"repo": "cain42-discop1-qualification",
+"manifest": "frozen/snapshots/audit_manifests/completed-results-20261215T134342Z_SHA256SUMS.txt",
+"match": 0,
+"mismatch": [],
+"missing": [
+"discop1-pilot-completed.tar.gz"
+]
+},
+{
+"repo": "cain42-discop1-qualification",
+"manifest": "frozen/snapshots/audit_manifests/audit-snapshot-20261215T132536Z_SHA256SUMS.txt",
+"match": 0,
+"mismatch": [],
+"missing": [
+"discop1-dev-frozen.tar.gz",
+"DISCOP1_PREREGISTERED_EXPERIMENT.md",
+"pilot.jsonl.observed_20261215T132536Z",
+"pilot.log.observed_20261215T132536Z",
+"PREREGISTRATION_DISCOP1_DRAFT.md"
+]
+},
+{
+"repo": "cain42-external-replication-kit-2026-12-14",
+"manifest": "bound6/SHA256SUMS.txt",
+"match": 14,
+"mismatch": [],
+"missing": [
+"CHECKPOINT.jsonl"
+]
+},
+{
+"repo": "cain42-hda1-stream-v2-rsi-evidence",
+"manifest": "CAIN42_HDA1_RSI_MISSION_2026-12-11/CAIN_REPRODUCTION_PACKAGE/SHA256SUMS.txt",
+"match": 0,
+"mismatch": [],
+"missing": [
+"CAIN_ADAPTIVE_DISCOVERY_STREAM_V2/README.md",
+"CAIN_ADAPTIVE_DISCOVERY_STREAM_V2/benchmark_v2.py",
+"CAIN_ADAPTIVE_DISCOVERY_STREAM_V2/stream_v2.py",
+"CAIN_AUTONOMOUS_PRIMITIVE_INVENTOR/README.md",
+"CAIN_AUTONOMOUS_PRIMITIVE_INVENTOR/evaluate_inventor.py",
+"CAIN_AUTONOMOUS_PRIMITIVE_INVENTOR/primitive_inventor.py",
+"CAIN_CAPABILITY_FRONTIER.md",
+"CAIN_COMPUTE_MATCHED_COMPARISONS.json",
+"CAIN_CROSS_DOMAIN_TRANSFER_RESULTS.json",
+"CAIN_FAILURE_REGISTER.json",
+"CAIN_FINAL_EVOLUTION_REPORT.md",
+"CAIN_GENERATIONAL_INHERITANCE_REPORT.md",
+"CAIN_NEW_PRIMITIVE_REGISTRY.json",
+"CAIN_PRIMITIVE_VALIDATION_RESULTS.json",
+"CAIN_PUBLIC_RESEARCH_DISCLOSURE.md",
+"CAIN_REPRODUCTION_PACKAGE/ENVIRONMENT.json",
+"CAIN_REPRODUCTION_PACKAGE/TAMPER_TEST_RESULTS.json",
+"CAIN_REPRODUCTION_PACKAGE/reproduce.sh",
+"CAIN_REPRODUCTION_PACKAGE/verify_mission_offline.py",
+"CAIN_SECOND_ORDER_RSI_PREREGISTRATION.json",
+"CAIN_SECOND_ORDER_RSI_PREREGISTRATION.md",
+"CAIN_SECOND_ORDER_RSI_PREREGISTRATION.tsq",
+"CAIN_SECOND_ORDER_RSI_PREREGISTRATION.tsr",
+"CAIN_SECOND_ORDER_RSI_RESULTS.json",
+"CAIN_SECURITY_VERIFICATION_REPORT.md",
+"CAIN_UNREACHABLE_TASK_ANALYSIS.json",
+"HDA1_COMPONENT_ABLATIONS.json",
+"HDA1_COMPUTE_ATTRIBUTION.json",
+"HDA1_FINAL_CONFIRMATORY_REPORT.md",
+"HDA1_FORENSIC_AUDIT_AND_FRESH20.json"
+]
+},
+{
+"repo": "cain42-ksr81r-engine-replay",
+"manifest": "MANIFEST.sha256",
+"match": 3,
+"mismatch": [
+"README.md"
+],
+"missing": []
+},
+{
+"repo": "cain42-rsi-line-evidence-2026-12-13",
+"manifest": "studies/CAIN42_RSI_PGI4R_THRESHOLD_LONG_BAND_2026-12-13/SHA256SUMS.txt",
+"match": 7,
+"mismatch": [],
+"missing": [
+"REPLICATION_NOTE.md"
+]
+},
+{
+"repo": "cain42-rsi-line-evidence-2026-12-13",
+"manifest": "studies/CAIN42_RSI_HO65_INDEPENDENT_SEQ_2026-12-13/SHA256SUMS.txt",
+"match": 7,
+"mismatch": [],
+"missing": [
+"RUN_HO65.py"
+]
+},
+{
+"repo": "cain42-rsi-line-evidence-2026-12-13",
+"manifest": "studies/CAIN42_RSI_SEQ2_FAMILY_C_2026-12-13/SHA256SUMS.txt",
+"match": 7,
+"mismatch": [],
+"missing": [
+"RSI_SEQ2_ERRATUM_2026-12-13.md"
+]
+},
+{
+"repo": "cain42-rsi-line-evidence-2026-12-13",
+"manifest": "studies/CAIN42_RSI_LFS2_WITHIN_FAMILY_2026-12-13/SHA256SUMS.txt",
+"match": 9,
+"mismatch": [],
+"missing": [
+"analyze_ambiguity.py"
+]
+},
+{
+"repo": "cain42-rsi-line-evidence-2026-12-13",
+"manifest": "studies/CAIN42_RSI_HO57_HEADROOM_CARRYOVER_2026-12-13/SHA256SUMS.txt",
+"match": 6,
+"mismatch": [
+"RSI_HO57_REPORT.md"
+],
+"missing": [
+"RSI_HO57_PILOT.txt"
+]
+},
+{
+"repo": "cain42-rsi-line-evidence-2026-12-13",
+"manifest": "studies/CAIN42_RSI_HO58_LENGTH_FALSIFICATION_2026-12-13/SHA256SUMS.txt",
+"match": 7,
+"mismatch": [],
+"missing": [
+"PROVENANCE.md",
+"RUN_HO58_ALTERNATE_UNEXECUTED.py",
+"RUN_HO58_EXECUTED.py"
+]
+},
+{
+"repo": "cain42-rsi-line-evidence-2026-12-13",
+"manifest": "studies/CAIN42_RSI_HO61_DISJOINT_DISCOVERY_2026-12-13/SHA256SUMS.txt",
+"match": 8,
+"mismatch": [],
+"missing": [
+"RSI_HO61_ADDENDUM_CONVERGENCE.md",
+"RUN_HO61_COMPUTE_CONTROL.py"
+]
+},
+{
+"repo": "cain42-rsi-lineage1-2026-12-14",
+"manifest": "CAIN42_RSI_LINEAGE1_2026-12-14/SHA256SUMS.txt",
+"match": 10,
+"mismatch": [],
+"missing": [
+"SIGNING_PUBLIC_KEY.pem"
+]
+}
+]

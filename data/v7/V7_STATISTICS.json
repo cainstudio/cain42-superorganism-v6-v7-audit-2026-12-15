@@ -1,0 +1,1835 @@
+{
+  "schema": "cain42.v7_statistical_audit.v1",
+  "experiment_id": "V7-G0-G5-LONGITUDINAL-3DOMAIN-DEV-2026-12-15",
+  "scope": "DEVELOPMENT_AND_VALIDATION_ONLY (zero protected SyGuS/SRBench access)",
+  "total_rows": 504,
+  "domains": {
+    "bitvector_algebra_dev": {
+      "n_seeds": 12,
+      "seeds": [
+        7201,
+        7202,
+        7203,
+        7204,
+        7205,
+        7206,
+        7207,
+        7208,
+        7209,
+        7210,
+        7211,
+        7212
+      ],
+      "arms": {
+        "C_COMPUTE_MATCHED_NONREC": {
+          "n_seeds": 12,
+          "mean_solve_rate": 0.469907,
+          "total_solved": 203,
+          "total_eval": 432,
+          "total_fp": 16,
+          "mean_eval_ops": 1186.48,
+          "mean_disc_ops": 3561.8,
+          "mean_actual_spent_ops_per_task": 1285.42,
+          "mean_pruned_by_laws": 0.0,
+          "total_macro2_solves": 0
+        },
+        "C_FIXED_SCHEDULE_NO_PLANNER": {
+          "n_seeds": 12,
+          "mean_solve_rate": 0.511574,
+          "total_solved": 221,
+          "total_eval": 432,
+          "total_fp": 15,
+          "mean_eval_ops": 1134.12,
+          "mean_disc_ops": 3028.3,
+          "mean_actual_spent_ops_per_task": 1218.24,
+          "mean_pruned_by_laws": 2057.6,
+          "total_macro2_solves": 0
+        },
+        "C_HANDWRITTEN": {
+          "n_seeds": 12,
+          "mean_solve_rate": 0.483796,
+          "total_solved": 209,
+          "total_eval": 432,
+          "total_fp": 16,
+          "mean_eval_ops": 1174.82,
+          "mean_disc_ops": 0.0,
+          "mean_actual_spent_ops_per_task": 1174.82,
+          "mean_pruned_by_laws": 0.0,
+          "total_macro2_solves": 0
+        },
+        "C_INHERITANCE_ONLY": {
+          "n_seeds": 12,
+          "mean_solve_rate": 0.465278,
+          "total_solved": 201,
+          "total_eval": 432,
+          "total_fp": 16,
+          "mean_eval_ops": 1188.74,
+          "mean_disc_ops": 3403.6,
+          "mean_actual_spent_ops_per_task": 1283.28,
+          "mean_pruned_by_laws": 0.0,
+          "total_macro2_solves": 0
+        },
+        "C_NO_INHERITANCE": {
+          "n_seeds": 12,
+          "mean_solve_rate": 0.481481,
+          "total_solved": 208,
+          "total_eval": 432,
+          "total_fp": 17,
+          "mean_eval_ops": 1169.91,
+          "mean_disc_ops": 4250.8,
+          "mean_actual_spent_ops_per_task": 1287.99,
+          "mean_pruned_by_laws": 2144.8,
+          "total_macro2_solves": 0
+        },
+        "C_RANDOM_SEARCH": {
+          "n_seeds": 12,
+          "mean_solve_rate": 0.145833,
+          "total_solved": 63,
+          "total_eval": 432,
+          "total_fp": 4,
+          "mean_eval_ops": 1512.57,
+          "mean_disc_ops": 0.0,
+          "mean_actual_spent_ops_per_task": 1512.57,
+          "mean_pruned_by_laws": 0.0,
+          "total_macro2_solves": 0
+        },
+        "C_RESET_MEMORY": {
+          "n_seeds": 12,
+          "mean_solve_rate": 0.150463,
+          "total_solved": 65,
+          "total_eval": 432,
+          "total_fp": 5,
+          "mean_eval_ops": 1514.26,
+          "mean_disc_ops": 5924.3,
+          "mean_actual_spent_ops_per_task": 1678.83,
+          "mean_pruned_by_laws": 0.0,
+          "total_macro2_solves": 0
+        },
+        "G0_FROZEN_PLAIN": {
+          "n_seeds": 12,
+          "mean_solve_rate": 0.150463,
+          "total_solved": 65,
+          "total_eval": 432,
+          "total_fp": 5,
+          "mean_eval_ops": 1514.26,
+          "mean_disc_ops": 0.0,
+          "mean_actual_spent_ops_per_task": 1514.26,
+          "mean_pruned_by_laws": 0.0,
+          "total_macro2_solves": 0
+        },
+        "G1_DISCOVER_R1": {
+          "n_seeds": 12,
+          "mean_solve_rate": 0.465278,
+          "total_solved": 201,
+          "total_eval": 432,
+          "total_fp": 16,
+          "mean_eval_ops": 1188.74,
+          "mean_disc_ops": 3403.6,
+          "mean_actual_spent_ops_per_task": 1283.28,
+          "mean_pruned_by_laws": 0.0,
+          "total_macro2_solves": 0
+        },
+        "G2_LAW_COMPILE_R2": {
+          "n_seeds": 12,
+          "mean_solve_rate": 0.511574,
+          "total_solved": 221,
+          "total_eval": 432,
+          "total_fp": 15,
+          "mean_eval_ops": 1134.12,
+          "mean_disc_ops": 3019.7,
+          "mean_actual_spent_ops_per_task": 1217.99,
+          "mean_pruned_by_laws": 2057.6,
+          "total_macro2_solves": 0
+        },
+        "G3_SOFT_EB_YIELD": {
+          "n_seeds": 12,
+          "mean_solve_rate": 0.511574,
+          "total_solved": 221,
+          "total_eval": 432,
+          "total_fp": 15,
+          "mean_eval_ops": 1119.88,
+          "mean_disc_ops": 5407.7,
+          "mean_actual_spent_ops_per_task": 1270.09,
+          "mean_pruned_by_laws": 1995.5,
+          "total_macro2_solves": 0
+        },
+        "G4_META_CANON_MACROS": {
+          "n_seeds": 12,
+          "mean_solve_rate": 0.511574,
+          "total_solved": 221,
+          "total_eval": 432,
+          "total_fp": 14,
+          "mean_eval_ops": 1141.79,
+          "mean_disc_ops": 5924.3,
+          "mean_actual_spent_ops_per_task": 1306.36,
+          "mean_pruned_by_laws": 1861.8,
+          "total_macro2_solves": 11
+        },
+        "G5_LONGITUDINAL_GOV": {
+          "n_seeds": 12,
+          "mean_solve_rate": 0.509259,
+          "total_solved": 220,
+          "total_eval": 432,
+          "total_fp": 15,
+          "mean_eval_ops": 1115.89,
+          "mean_disc_ops": 17684.2,
+          "mean_actual_spent_ops_per_task": 1607.12,
+          "mean_pruned_by_laws": 1895.2,
+          "total_macro2_solves": 0
+        },
+        "V6_FROZEN_G3_HARDPRUNE": {
+          "n_seeds": 12,
+          "mean_solve_rate": 0.488426,
+          "total_solved": 211,
+          "total_eval": 432,
+          "total_fp": 14,
+          "mean_eval_ops": 1153.46,
+          "mean_disc_ops": 9230.0,
+          "mean_actual_spent_ops_per_task": 1409.85,
+          "mean_pruned_by_laws": 2096.5,
+          "total_macro2_solves": 19
+        }
+      },
+      "contrasts": [
+        {
+          "id": "H1_G4_vs_G0",
+          "treatment": "G4_META_CANON_MACROS",
+          "control": "G0_FROZEN_PLAIN",
+          "primary": true,
+          "sesoi": 0.1,
+          "ops_cap": 1.0,
+          "mean_diff": 0.361111,
+          "ci95": [
+            0.31713,
+            0.402778
+          ],
+          "perm_p1": 0.000244,
+          "holm_p1": 0.001464,
+          "seed_record": "12+/00/0-",
+          "actual_spent_ops_ratio": 0.8627,
+          "eval_only_ops_ratio": 0.754,
+          "pass": true
+        },
+        {
+          "id": "H2_V7G3_vs_V6G3",
+          "treatment": "G3_SOFT_EB_YIELD",
+          "control": "V6_FROZEN_G3_HARDPRUNE",
+          "primary": true,
+          "sesoi": 0.0,
+          "ops_cap": 1.0,
+          "mean_diff": 0.023148,
+          "ci95": [
+            0.00463,
+            0.043982
+          ],
+          "perm_p1": 0.039062,
+          "holm_p1": 0.078124,
+          "seed_record": "6+/50/1-",
+          "actual_spent_ops_ratio": 0.9009,
+          "eval_only_ops_ratio": 0.9709,
+          "pass": true
+        },
+        {
+          "id": "H3_G4_vs_G1",
+          "treatment": "G4_META_CANON_MACROS",
+          "control": "G1_DISCOVER_R1",
+          "primary": true,
+          "sesoi": 0.02,
+          "ops_cap": 1.05,
+          "mean_diff": 0.046296,
+          "ci95": [
+            0.013889,
+            0.078704
+          ],
+          "perm_p1": 0.011719,
+          "holm_p1": 0.04883,
+          "seed_record": "8+/20/2-",
+          "actual_spent_ops_ratio": 1.018,
+          "eval_only_ops_ratio": 0.9605,
+          "pass": true
+        },
+        {
+          "id": "H4_G4_vs_HAND",
+          "treatment": "G4_META_CANON_MACROS",
+          "control": "C_HANDWRITTEN",
+          "primary": true,
+          "sesoi": 0.02,
+          "ops_cap": 1.15,
+          "mean_diff": 0.027778,
+          "ci95": [
+            0.002315,
+            0.050926
+          ],
+          "perm_p1": 0.043945,
+          "holm_p1": 0.078124,
+          "seed_record": "8+/10/3-",
+          "actual_spent_ops_ratio": 1.112,
+          "eval_only_ops_ratio": 0.9719,
+          "pass": false
+        },
+        {
+          "id": "H5_G4_vs_NONREC",
+          "treatment": "G4_META_CANON_MACROS",
+          "control": "C_COMPUTE_MATCHED_NONREC",
+          "primary": true,
+          "sesoi": 0.02,
+          "ops_cap": 1.05,
+          "mean_diff": 0.041667,
+          "ci95": [
+            0.013889,
+            0.069444
+          ],
+          "perm_p1": 0.012695,
+          "holm_p1": 0.04883,
+          "seed_record": "8+/20/2-",
+          "actual_spent_ops_ratio": 1.0163,
+          "eval_only_ops_ratio": 0.9623,
+          "pass": true
+        },
+        {
+          "id": "H6_G2_vs_NO_INHERIT",
+          "treatment": "G2_LAW_COMPILE_R2",
+          "control": "C_NO_INHERITANCE",
+          "primary": true,
+          "sesoi": 0.0,
+          "ops_cap": 1.0,
+          "mean_diff": 0.030093,
+          "ci95": [
+            0.009259,
+            0.048611
+          ],
+          "perm_p1": 0.009766,
+          "holm_p1": 0.04883,
+          "seed_record": "8+/20/2-",
+          "actual_spent_ops_ratio": 0.9457,
+          "eval_only_ops_ratio": 0.9694,
+          "pass": true
+        },
+        {
+          "id": "S1_G5_vs_V6G3",
+          "treatment": "G5_LONGITUDINAL_GOV",
+          "control": "V6_FROZEN_G3_HARDPRUNE",
+          "primary": false,
+          "sesoi": 0.0,
+          "ops_cap": 1.05,
+          "mean_diff": 0.020834,
+          "ci95": [
+            -0.004629,
+            0.050926
+          ],
+          "perm_p1": 0.078125,
+          "holm_p1": null,
+          "seed_record": "5+/40/3-",
+          "actual_spent_ops_ratio": 1.1399,
+          "eval_only_ops_ratio": 0.9674,
+          "pass": false
+        },
+        {
+          "id": "S2_G5_vs_HAND",
+          "treatment": "G5_LONGITUDINAL_GOV",
+          "control": "C_HANDWRITTEN",
+          "primary": false,
+          "sesoi": 0.02,
+          "ops_cap": 1.15,
+          "mean_diff": 0.025463,
+          "ci95": [
+            -0.004629,
+            0.05787
+          ],
+          "perm_p1": 0.085938,
+          "holm_p1": null,
+          "seed_record": "6+/20/4-",
+          "actual_spent_ops_ratio": 1.368,
+          "eval_only_ops_ratio": 0.9498,
+          "pass": false
+        },
+        {
+          "id": "S3_G3_vs_G2",
+          "treatment": "G3_SOFT_EB_YIELD",
+          "control": "G2_LAW_COMPILE_R2",
+          "primary": false,
+          "sesoi": 0.0,
+          "ops_cap": 1.05,
+          "mean_diff": -0.0,
+          "ci95": [
+            -0.013889,
+            0.013889
+          ],
+          "perm_p1": 0.5625,
+          "holm_p1": null,
+          "seed_record": "4+/50/3-",
+          "actual_spent_ops_ratio": 1.0428,
+          "eval_only_ops_ratio": 0.9874,
+          "pass": true
+        },
+        {
+          "id": "S4_G4_vs_G3",
+          "treatment": "G4_META_CANON_MACROS",
+          "control": "G3_SOFT_EB_YIELD",
+          "primary": false,
+          "sesoi": 0.0,
+          "ops_cap": 1.05,
+          "mean_diff": 0.0,
+          "ci95": [
+            -0.013889,
+            0.013889
+          ],
+          "perm_p1": 0.625,
+          "holm_p1": null,
+          "seed_record": "2+/80/2-",
+          "actual_spent_ops_ratio": 1.0286,
+          "eval_only_ops_ratio": 1.0196,
+          "pass": true
+        },
+        {
+          "id": "S5_G2_vs_G1",
+          "treatment": "G2_LAW_COMPILE_R2",
+          "control": "G1_DISCOVER_R1",
+          "primary": false,
+          "sesoi": 0.0,
+          "ops_cap": 1.0,
+          "mean_diff": 0.046296,
+          "ci95": [
+            0.020833,
+            0.074074
+          ],
+          "perm_p1": 0.003906,
+          "holm_p1": null,
+          "seed_record": "8+/30/1-",
+          "actual_spent_ops_ratio": 0.9491,
+          "eval_only_ops_ratio": 0.954,
+          "pass": true
+        },
+        {
+          "id": "S6_G2_vs_FIXED_PLAN",
+          "treatment": "G2_LAW_COMPILE_R2",
+          "control": "C_FIXED_SCHEDULE_NO_PLANNER",
+          "primary": false,
+          "sesoi": 0.0,
+          "ops_cap": 1.0,
+          "mean_diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "perm_p1": 1.0,
+          "holm_p1": null,
+          "seed_record": "0+/120/0-",
+          "actual_spent_ops_ratio": 0.9998,
+          "eval_only_ops_ratio": 1.0,
+          "pass": true
+        },
+        {
+          "id": "S7_G4_vs_RESET",
+          "treatment": "G4_META_CANON_MACROS",
+          "control": "C_RESET_MEMORY",
+          "primary": false,
+          "sesoi": 0.1,
+          "ops_cap": 1.0,
+          "mean_diff": 0.361111,
+          "ci95": [
+            0.31713,
+            0.402778
+          ],
+          "perm_p1": 0.000244,
+          "holm_p1": null,
+          "seed_record": "12+/00/0-",
+          "actual_spent_ops_ratio": 0.7781,
+          "eval_only_ops_ratio": 0.754,
+          "pass": true
+        },
+        {
+          "id": "S8_G4_vs_RANDOM",
+          "treatment": "G4_META_CANON_MACROS",
+          "control": "C_RANDOM_SEARCH",
+          "primary": false,
+          "sesoi": 0.1,
+          "ops_cap": 1.0,
+          "mean_diff": 0.365741,
+          "ci95": [
+            0.3125,
+            0.418981
+          ],
+          "perm_p1": 0.000244,
+          "holm_p1": null,
+          "seed_record": "12+/00/0-",
+          "actual_spent_ops_ratio": 0.8637,
+          "eval_only_ops_ratio": 0.7549,
+          "pass": true
+        },
+        {
+          "id": "S9_G1_vs_G0",
+          "treatment": "G1_DISCOVER_R1",
+          "control": "G0_FROZEN_PLAIN",
+          "primary": false,
+          "sesoi": 0.1,
+          "ops_cap": 1.0,
+          "mean_diff": 0.314815,
+          "ci95": [
+            0.270833,
+            0.361111
+          ],
+          "perm_p1": 0.000244,
+          "holm_p1": null,
+          "seed_record": "12+/00/0-",
+          "actual_spent_ops_ratio": 0.8475,
+          "eval_only_ops_ratio": 0.785,
+          "pass": true
+        },
+        {
+          "id": "S10_G5_vs_G4",
+          "treatment": "G5_LONGITUDINAL_GOV",
+          "control": "G4_META_CANON_MACROS",
+          "primary": false,
+          "sesoi": 0.0,
+          "ops_cap": 1.05,
+          "mean_diff": -0.002315,
+          "ci95": [
+            -0.023148,
+            0.018519
+          ],
+          "perm_p1": 0.59375,
+          "holm_p1": null,
+          "seed_record": "2+/70/3-",
+          "actual_spent_ops_ratio": 1.2302,
+          "eval_only_ops_ratio": 0.9773,
+          "pass": false
+        },
+        {
+          "id": "S11_G5_vs_G3",
+          "treatment": "G5_LONGITUDINAL_GOV",
+          "control": "G3_SOFT_EB_YIELD",
+          "primary": false,
+          "sesoi": 0.0,
+          "ops_cap": 1.05,
+          "mean_diff": -0.002315,
+          "ci95": [
+            -0.011574,
+            0.006945
+          ],
+          "perm_p1": 0.6875,
+          "holm_p1": null,
+          "seed_record": "2+/70/3-",
+          "actual_spent_ops_ratio": 1.2654,
+          "eval_only_ops_ratio": 0.9964,
+          "pass": false
+        },
+        {
+          "id": "S12_G5_vs_G2",
+          "treatment": "G5_LONGITUDINAL_GOV",
+          "control": "G2_LAW_COMPILE_R2",
+          "primary": false,
+          "sesoi": 0.0,
+          "ops_cap": 1.05,
+          "mean_diff": -0.002315,
+          "ci95": [
+            -0.013889,
+            0.009259
+          ],
+          "perm_p1": 0.65625,
+          "holm_p1": null,
+          "seed_record": "3+/50/4-",
+          "actual_spent_ops_ratio": 1.3195,
+          "eval_only_ops_ratio": 0.9839,
+          "pass": false
+        },
+        {
+          "id": "S13_G4_vs_G2",
+          "treatment": "G4_META_CANON_MACROS",
+          "control": "G2_LAW_COMPILE_R2",
+          "primary": false,
+          "sesoi": 0.0,
+          "ops_cap": 1.05,
+          "mean_diff": -0.0,
+          "ci95": [
+            -0.020833,
+            0.023148
+          ],
+          "perm_p1": 0.546875,
+          "holm_p1": null,
+          "seed_record": "4+/40/4-",
+          "actual_spent_ops_ratio": 1.0725,
+          "eval_only_ops_ratio": 1.0068,
+          "pass": false
+        },
+        {
+          "id": "S14_G3_vs_HAND",
+          "treatment": "G3_SOFT_EB_YIELD",
+          "control": "C_HANDWRITTEN",
+          "primary": false,
+          "sesoi": 0.0,
+          "ops_cap": 1.15,
+          "mean_diff": 0.027778,
+          "ci95": [
+            -0.002315,
+            0.055556
+          ],
+          "perm_p1": 0.063965,
+          "holm_p1": null,
+          "seed_record": "7+/10/4-",
+          "actual_spent_ops_ratio": 1.0811,
+          "eval_only_ops_ratio": 0.9532,
+          "pass": true
+        },
+        {
+          "id": "S15_G3_vs_NONREC",
+          "treatment": "G3_SOFT_EB_YIELD",
+          "control": "C_COMPUTE_MATCHED_NONREC",
+          "primary": false,
+          "sesoi": 0.0,
+          "ops_cap": 1.0,
+          "mean_diff": 0.041667,
+          "ci95": [
+            0.011574,
+            0.071759
+          ],
+          "perm_p1": 0.015625,
+          "holm_p1": null,
+          "seed_record": "7+/30/2-",
+          "actual_spent_ops_ratio": 0.9881,
+          "eval_only_ops_ratio": 0.9439,
+          "pass": true
+        },
+        {
+          "id": "S16_G2_vs_HAND",
+          "treatment": "G2_LAW_COMPILE_R2",
+          "control": "C_HANDWRITTEN",
+          "primary": false,
+          "sesoi": 0.0,
+          "ops_cap": 1.05,
+          "mean_diff": 0.027778,
+          "ci95": [
+            0.00463,
+            0.050926
+          ],
+          "perm_p1": 0.03125,
+          "holm_p1": null,
+          "seed_record": "7+/40/1-",
+          "actual_spent_ops_ratio": 1.0368,
+          "eval_only_ops_ratio": 0.9654,
+          "pass": true
+        }
+      ],
+      "primary_passed": 5,
+      "primary_total": 6
+    },
+    "graph_state_dev": {
+      "n_seeds": 12,
+      "seeds": [
+        7301,
+        7302,
+        7303,
+        7304,
+        7305,
+        7306,
+        7307,
+        7308,
+        7309,
+        7310,
+        7311,
+        7312
+      ],
+      "arms": {
+        "C_COMPUTE_MATCHED_NONREC": {
+          "n_seeds": 12,
+          "mean_solve_rate": 0.615741,
+          "total_solved": 266,
+          "total_eval": 432,
+          "total_fp": 1,
+          "mean_eval_ops": 944.65,
+          "mean_disc_ops": 4202.3,
+          "mean_actual_spent_ops_per_task": 1061.38,
+          "mean_pruned_by_laws": 0.0,
+          "total_macro2_solves": 0
+        },
+        "C_FIXED_SCHEDULE_NO_PLANNER": {
+          "n_seeds": 12,
+          "mean_solve_rate": 0.613426,
+          "total_solved": 265,
+          "total_eval": 432,
+          "total_fp": 2,
+          "mean_eval_ops": 926.16,
+          "mean_disc_ops": 3501.8,
+          "mean_actual_spent_ops_per_task": 1023.43,
+          "mean_pruned_by_laws": 2437.7,
+          "total_macro2_solves": 0
+        },
+        "C_HANDWRITTEN": {
+          "n_seeds": 12,
+          "mean_solve_rate": 0.606481,
+          "total_solved": 262,
+          "total_eval": 432,
+          "total_fp": 1,
+          "mean_eval_ops": 959.54,
+          "mean_disc_ops": 0.0,
+          "mean_actual_spent_ops_per_task": 959.54,
+          "mean_pruned_by_laws": 0.0,
+          "total_macro2_solves": 0
+        },
+        "C_INHERITANCE_ONLY": {
+          "n_seeds": 12,
+          "mean_solve_rate": 0.622685,
+          "total_solved": 269,
+          "total_eval": 432,
+          "total_fp": 1,
+          "mean_eval_ops": 931.88,
+          "mean_disc_ops": 4013.2,
+          "mean_actual_spent_ops_per_task": 1043.36,
+          "mean_pruned_by_laws": 0.0,
+          "total_macro2_solves": 0
+        },
+        "C_NO_INHERITANCE": {
+          "n_seeds": 12,
+          "mean_solve_rate": 0.627315,
+          "total_solved": 271,
+          "total_eval": 432,
+          "total_fp": 1,
+          "mean_eval_ops": 919.8,
+          "mean_disc_ops": 5039.8,
+          "mean_actual_spent_ops_per_task": 1059.8,
+          "mean_pruned_by_laws": 2409.6,
+          "total_macro2_solves": 0
+        },
+        "C_RANDOM_SEARCH": {
+          "n_seeds": 12,
+          "mean_solve_rate": 0.282407,
+          "total_solved": 122,
+          "total_eval": 432,
+          "total_fp": 0,
+          "mean_eval_ops": 1367.7,
+          "mean_disc_ops": 0.0,
+          "mean_actual_spent_ops_per_task": 1367.7,
+          "mean_pruned_by_laws": 0.0,
+          "total_macro2_solves": 0
+        },
+        "C_RESET_MEMORY": {
+          "n_seeds": 12,
+          "mean_solve_rate": 0.263889,
+          "total_solved": 114,
+          "total_eval": 432,
+          "total_fp": 0,
+          "mean_eval_ops": 1371.42,
+          "mean_disc_ops": 6140.2,
+          "mean_actual_spent_ops_per_task": 1541.98,
+          "mean_pruned_by_laws": 0.0,
+          "total_macro2_solves": 0
+        },
+        "G0_FROZEN_PLAIN": {
+          "n_seeds": 12,
+          "mean_solve_rate": 0.263889,
+          "total_solved": 114,
+          "total_eval": 432,
+          "total_fp": 0,
+          "mean_eval_ops": 1371.42,
+          "mean_disc_ops": 0.0,
+          "mean_actual_spent_ops_per_task": 1371.42,
+          "mean_pruned_by_laws": 0.0,
+          "total_macro2_solves": 0
+        },
+        "G1_DISCOVER_R1": {
+          "n_seeds": 12,
+          "mean_solve_rate": 0.622685,
+          "total_solved": 269,
+          "total_eval": 432,
+          "total_fp": 1,
+          "mean_eval_ops": 931.88,
+          "mean_disc_ops": 4013.2,
+          "mean_actual_spent_ops_per_task": 1043.36,
+          "mean_pruned_by_laws": 0.0,
+          "total_macro2_solves": 0
+        },
+        "G2_LAW_COMPILE_R2": {
+          "n_seeds": 12,
+          "mean_solve_rate": 0.613426,
+          "total_solved": 265,
+          "total_eval": 432,
+          "total_fp": 2,
+          "mean_eval_ops": 926.16,
+          "mean_disc_ops": 3446.5,
+          "mean_actual_spent_ops_per_task": 1021.89,
+          "mean_pruned_by_laws": 2437.7,
+          "total_macro2_solves": 0
+        },
+        "G3_SOFT_EB_YIELD": {
+          "n_seeds": 12,
+          "mean_solve_rate": 0.655092,
+          "total_solved": 283,
+          "total_eval": 432,
+          "total_fp": 2,
+          "mean_eval_ops": 920.46,
+          "mean_disc_ops": 5596.8,
+          "mean_actual_spent_ops_per_task": 1075.93,
+          "mean_pruned_by_laws": 1917.5,
+          "total_macro2_solves": 0
+        },
+        "G4_META_CANON_MACROS": {
+          "n_seeds": 12,
+          "mean_solve_rate": 0.657407,
+          "total_solved": 284,
+          "total_eval": 432,
+          "total_fp": 2,
+          "mean_eval_ops": 956.08,
+          "mean_disc_ops": 6140.2,
+          "mean_actual_spent_ops_per_task": 1126.64,
+          "mean_pruned_by_laws": 1514.8,
+          "total_macro2_solves": 11
+        },
+        "G5_LONGITUDINAL_GOV": {
+          "n_seeds": 12,
+          "mean_solve_rate": 0.652778,
+          "total_solved": 282,
+          "total_eval": 432,
+          "total_fp": 2,
+          "mean_eval_ops": 922.88,
+          "mean_disc_ops": 14972.2,
+          "mean_actual_spent_ops_per_task": 1338.78,
+          "mean_pruned_by_laws": 1787.8,
+          "total_macro2_solves": 0
+        },
+        "V6_FROZEN_G3_HARDPRUNE": {
+          "n_seeds": 12,
+          "mean_solve_rate": 0.627315,
+          "total_solved": 271,
+          "total_eval": 432,
+          "total_fp": 2,
+          "mean_eval_ops": 953.39,
+          "mean_disc_ops": 8590.6,
+          "mean_actual_spent_ops_per_task": 1192.02,
+          "mean_pruned_by_laws": 1831.2,
+          "total_macro2_solves": 24
+        }
+      },
+      "contrasts": [
+        {
+          "id": "H1_G4_vs_G0",
+          "treatment": "G4_META_CANON_MACROS",
+          "control": "G0_FROZEN_PLAIN",
+          "primary": true,
+          "sesoi": 0.1,
+          "ops_cap": 1.0,
+          "mean_diff": 0.393518,
+          "ci95": [
+            0.347222,
+            0.4375
+          ],
+          "perm_p1": 0.000244,
+          "holm_p1": 0.001464,
+          "seed_record": "12+/00/0-",
+          "actual_spent_ops_ratio": 0.8215,
+          "eval_only_ops_ratio": 0.6971,
+          "pass": true
+        },
+        {
+          "id": "H2_V7G3_vs_V6G3",
+          "treatment": "G3_SOFT_EB_YIELD",
+          "control": "V6_FROZEN_G3_HARDPRUNE",
+          "primary": true,
+          "sesoi": 0.0,
+          "ops_cap": 1.0,
+          "mean_diff": 0.027778,
+          "ci95": [
+            -0.009259,
+            0.064815
+          ],
+          "perm_p1": 0.117188,
+          "holm_p1": 0.234376,
+          "seed_record": "6+/40/2-",
+          "actual_spent_ops_ratio": 0.9026,
+          "eval_only_ops_ratio": 0.9655,
+          "pass": true
+        },
+        {
+          "id": "H3_G4_vs_G1",
+          "treatment": "G4_META_CANON_MACROS",
+          "control": "G1_DISCOVER_R1",
+          "primary": true,
+          "sesoi": 0.02,
+          "ops_cap": 1.05,
+          "mean_diff": 0.034722,
+          "ci95": [
+            0.002315,
+            0.069444
+          ],
+          "perm_p1": 0.042969,
+          "holm_p1": 0.128907,
+          "seed_record": "7+/20/3-",
+          "actual_spent_ops_ratio": 1.0798,
+          "eval_only_ops_ratio": 1.026,
+          "pass": false
+        },
+        {
+          "id": "H4_G4_vs_HAND",
+          "treatment": "G4_META_CANON_MACROS",
+          "control": "C_HANDWRITTEN",
+          "primary": true,
+          "sesoi": 0.02,
+          "ops_cap": 1.15,
+          "mean_diff": 0.050926,
+          "ci95": [
+            0.018518,
+            0.085648
+          ],
+          "perm_p1": 0.008789,
+          "holm_p1": 0.043945,
+          "seed_record": "9+/10/2-",
+          "actual_spent_ops_ratio": 1.1741,
+          "eval_only_ops_ratio": 0.9964,
+          "pass": false
+        },
+        {
+          "id": "H5_G4_vs_NONREC",
+          "treatment": "G4_META_CANON_MACROS",
+          "control": "C_COMPUTE_MATCHED_NONREC",
+          "primary": true,
+          "sesoi": 0.02,
+          "ops_cap": 1.05,
+          "mean_diff": 0.041667,
+          "ci95": [
+            0.009259,
+            0.071759
+          ],
+          "perm_p1": 0.018555,
+          "holm_p1": 0.07422,
+          "seed_record": "8+/20/2-",
+          "actual_spent_ops_ratio": 1.0615,
+          "eval_only_ops_ratio": 1.0121,
+          "pass": false
+        },
+        {
+          "id": "H6_G2_vs_NO_INHERIT",
+          "treatment": "G2_LAW_COMPILE_R2",
+          "control": "C_NO_INHERITANCE",
+          "primary": true,
+          "sesoi": 0.0,
+          "ops_cap": 1.0,
+          "mean_diff": -0.013889,
+          "ci95": [
+            -0.030092,
+            0.002315
+          ],
+          "perm_p1": 0.914062,
+          "holm_p1": 0.914062,
+          "seed_record": "1+/50/6-",
+          "actual_spent_ops_ratio": 0.9642,
+          "eval_only_ops_ratio": 1.0069,
+          "pass": false
+        },
+        {
+          "id": "S1_G5_vs_V6G3",
+          "treatment": "G5_LONGITUDINAL_GOV",
+          "control": "V6_FROZEN_G3_HARDPRUNE",
+          "primary": false,
+          "sesoi": 0.0,
+          "ops_cap": 1.05,
+          "mean_diff": 0.025463,
+          "ci95": [
+            -0.00463,
+            0.055556
+          ],
+          "perm_p1": 0.098633,
+          "holm_p1": null,
+          "seed_record": "7+/20/3-",
+          "actual_spent_ops_ratio": 1.1231,
+          "eval_only_ops_ratio": 0.968,
+          "pass": false
+        },
+        {
+          "id": "S2_G5_vs_HAND",
+          "treatment": "G5_LONGITUDINAL_GOV",
+          "control": "C_HANDWRITTEN",
+          "primary": false,
+          "sesoi": 0.02,
+          "ops_cap": 1.15,
+          "mean_diff": 0.046296,
+          "ci95": [
+            0.023148,
+            0.071759
+          ],
+          "perm_p1": 0.003418,
+          "holm_p1": null,
+          "seed_record": "10+/10/1-",
+          "actual_spent_ops_ratio": 1.3952,
+          "eval_only_ops_ratio": 0.9618,
+          "pass": false
+        },
+        {
+          "id": "S3_G3_vs_G2",
+          "treatment": "G3_SOFT_EB_YIELD",
+          "control": "G2_LAW_COMPILE_R2",
+          "primary": false,
+          "sesoi": 0.0,
+          "ops_cap": 1.05,
+          "mean_diff": 0.041666,
+          "ci95": [
+            0.023148,
+            0.0625
+          ],
+          "perm_p1": 0.001953,
+          "holm_p1": null,
+          "seed_record": "9+/30/0-",
+          "actual_spent_ops_ratio": 1.0529,
+          "eval_only_ops_ratio": 0.9939,
+          "pass": false
+        },
+        {
+          "id": "S4_G4_vs_G3",
+          "treatment": "G4_META_CANON_MACROS",
+          "control": "G3_SOFT_EB_YIELD",
+          "primary": false,
+          "sesoi": 0.0,
+          "ops_cap": 1.05,
+          "mean_diff": 0.002315,
+          "ci95": [
+            -0.006945,
+            0.011574
+          ],
+          "perm_p1": 0.5,
+          "holm_p1": null,
+          "seed_record": "3+/70/2-",
+          "actual_spent_ops_ratio": 1.0471,
+          "eval_only_ops_ratio": 1.0387,
+          "pass": true
+        },
+        {
+          "id": "S5_G2_vs_G1",
+          "treatment": "G2_LAW_COMPILE_R2",
+          "control": "G1_DISCOVER_R1",
+          "primary": false,
+          "sesoi": 0.0,
+          "ops_cap": 1.0,
+          "mean_diff": -0.009259,
+          "ci95": [
+            -0.027778,
+            0.00926
+          ],
+          "perm_p1": 0.78125,
+          "holm_p1": null,
+          "seed_record": "3+/30/6-",
+          "actual_spent_ops_ratio": 0.9794,
+          "eval_only_ops_ratio": 0.9939,
+          "pass": false
+        },
+        {
+          "id": "S6_G2_vs_FIXED_PLAN",
+          "treatment": "G2_LAW_COMPILE_R2",
+          "control": "C_FIXED_SCHEDULE_NO_PLANNER",
+          "primary": false,
+          "sesoi": 0.0,
+          "ops_cap": 1.0,
+          "mean_diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "perm_p1": 1.0,
+          "holm_p1": null,
+          "seed_record": "0+/120/0-",
+          "actual_spent_ops_ratio": 0.9985,
+          "eval_only_ops_ratio": 1.0,
+          "pass": true
+        },
+        {
+          "id": "S7_G4_vs_RESET",
+          "treatment": "G4_META_CANON_MACROS",
+          "control": "C_RESET_MEMORY",
+          "primary": false,
+          "sesoi": 0.1,
+          "ops_cap": 1.0,
+          "mean_diff": 0.393518,
+          "ci95": [
+            0.347222,
+            0.4375
+          ],
+          "perm_p1": 0.000244,
+          "holm_p1": null,
+          "seed_record": "12+/00/0-",
+          "actual_spent_ops_ratio": 0.7306,
+          "eval_only_ops_ratio": 0.6971,
+          "pass": true
+        },
+        {
+          "id": "S8_G4_vs_RANDOM",
+          "treatment": "G4_META_CANON_MACROS",
+          "control": "C_RANDOM_SEARCH",
+          "primary": false,
+          "sesoi": 0.1,
+          "ops_cap": 1.0,
+          "mean_diff": 0.375,
+          "ci95": [
+            0.326389,
+            0.418981
+          ],
+          "perm_p1": 0.000244,
+          "holm_p1": null,
+          "seed_record": "12+/00/0-",
+          "actual_spent_ops_ratio": 0.8237,
+          "eval_only_ops_ratio": 0.699,
+          "pass": true
+        },
+        {
+          "id": "S9_G1_vs_G0",
+          "treatment": "G1_DISCOVER_R1",
+          "control": "G0_FROZEN_PLAIN",
+          "primary": false,
+          "sesoi": 0.1,
+          "ops_cap": 1.0,
+          "mean_diff": 0.358796,
+          "ci95": [
+            0.324074,
+            0.388889
+          ],
+          "perm_p1": 0.000244,
+          "holm_p1": null,
+          "seed_record": "12+/00/0-",
+          "actual_spent_ops_ratio": 0.7608,
+          "eval_only_ops_ratio": 0.6795,
+          "pass": true
+        },
+        {
+          "id": "S10_G5_vs_G4",
+          "treatment": "G5_LONGITUDINAL_GOV",
+          "control": "G4_META_CANON_MACROS",
+          "primary": false,
+          "sesoi": 0.0,
+          "ops_cap": 1.05,
+          "mean_diff": -0.00463,
+          "ci95": [
+            -0.034722,
+            0.023148
+          ],
+          "perm_p1": 0.664062,
+          "holm_p1": null,
+          "seed_record": "4+/20/6-",
+          "actual_spent_ops_ratio": 1.1883,
+          "eval_only_ops_ratio": 0.9653,
+          "pass": false
+        },
+        {
+          "id": "S11_G5_vs_G3",
+          "treatment": "G5_LONGITUDINAL_GOV",
+          "control": "G3_SOFT_EB_YIELD",
+          "primary": false,
+          "sesoi": 0.0,
+          "ops_cap": 1.05,
+          "mean_diff": -0.002315,
+          "ci95": [
+            -0.025463,
+            0.020833
+          ],
+          "perm_p1": 0.640625,
+          "holm_p1": null,
+          "seed_record": "3+/50/4-",
+          "actual_spent_ops_ratio": 1.2443,
+          "eval_only_ops_ratio": 1.0026,
+          "pass": false
+        },
+        {
+          "id": "S12_G5_vs_G2",
+          "treatment": "G5_LONGITUDINAL_GOV",
+          "control": "G2_LAW_COMPILE_R2",
+          "primary": false,
+          "sesoi": 0.0,
+          "ops_cap": 1.05,
+          "mean_diff": 0.039352,
+          "ci95": [
+            0.023148,
+            0.060185
+          ],
+          "perm_p1": 0.000977,
+          "holm_p1": null,
+          "seed_record": "10+/20/0-",
+          "actual_spent_ops_ratio": 1.3101,
+          "eval_only_ops_ratio": 0.9965,
+          "pass": false
+        },
+        {
+          "id": "S13_G4_vs_G2",
+          "treatment": "G4_META_CANON_MACROS",
+          "control": "G2_LAW_COMPILE_R2",
+          "primary": false,
+          "sesoi": 0.0,
+          "ops_cap": 1.05,
+          "mean_diff": 0.043981,
+          "ci95": [
+            0.018518,
+            0.069444
+          ],
+          "perm_p1": 0.005859,
+          "holm_p1": null,
+          "seed_record": "8+/30/1-",
+          "actual_spent_ops_ratio": 1.1025,
+          "eval_only_ops_ratio": 1.0323,
+          "pass": false
+        },
+        {
+          "id": "S14_G3_vs_HAND",
+          "treatment": "G3_SOFT_EB_YIELD",
+          "control": "C_HANDWRITTEN",
+          "primary": false,
+          "sesoi": 0.0,
+          "ops_cap": 1.15,
+          "mean_diff": 0.048611,
+          "ci95": [
+            0.023148,
+            0.078704
+          ],
+          "perm_p1": 0.00293,
+          "holm_p1": null,
+          "seed_record": "10+/10/1-",
+          "actual_spent_ops_ratio": 1.1213,
+          "eval_only_ops_ratio": 0.9593,
+          "pass": true
+        },
+        {
+          "id": "S15_G3_vs_NONREC",
+          "treatment": "G3_SOFT_EB_YIELD",
+          "control": "C_COMPUTE_MATCHED_NONREC",
+          "primary": false,
+          "sesoi": 0.0,
+          "ops_cap": 1.0,
+          "mean_diff": 0.039352,
+          "ci95": [
+            0.016203,
+            0.064815
+          ],
+          "perm_p1": 0.009766,
+          "holm_p1": null,
+          "seed_record": "8+/30/1-",
+          "actual_spent_ops_ratio": 1.0137,
+          "eval_only_ops_ratio": 0.9744,
+          "pass": false
+        },
+        {
+          "id": "S16_G2_vs_HAND",
+          "treatment": "G2_LAW_COMPILE_R2",
+          "control": "C_HANDWRITTEN",
+          "primary": false,
+          "sesoi": 0.0,
+          "ops_cap": 1.05,
+          "mean_diff": 0.006945,
+          "ci95": [
+            -0.009259,
+            0.027778
+          ],
+          "perm_p1": 0.257812,
+          "holm_p1": null,
+          "seed_record": "4+/40/4-",
+          "actual_spent_ops_ratio": 1.065,
+          "eval_only_ops_ratio": 0.9652,
+          "pass": false
+        }
+      ],
+      "primary_passed": 2,
+      "primary_total": 6
+    },
+    "string_cipher_dev": {
+      "n_seeds": 12,
+      "seeds": [
+        7101,
+        7102,
+        7103,
+        7104,
+        7105,
+        7106,
+        7107,
+        7108,
+        7109,
+        7110,
+        7111,
+        7112
+      ],
+      "arms": {
+        "C_COMPUTE_MATCHED_NONREC": {
+          "n_seeds": 12,
+          "mean_solve_rate": 0.74537,
+          "total_solved": 322,
+          "total_eval": 432,
+          "total_fp": 12,
+          "mean_eval_ops": 763.0,
+          "mean_disc_ops": 3859.1,
+          "mean_actual_spent_ops_per_task": 870.2,
+          "mean_pruned_by_laws": 0.0,
+          "total_macro2_solves": 0
+        },
+        "C_FIXED_SCHEDULE_NO_PLANNER": {
+          "n_seeds": 12,
+          "mean_solve_rate": 0.743056,
+          "total_solved": 321,
+          "total_eval": 432,
+          "total_fp": 11,
+          "mean_eval_ops": 772.06,
+          "mean_disc_ops": 3337.5,
+          "mean_actual_spent_ops_per_task": 864.77,
+          "mean_pruned_by_laws": 1307.8,
+          "total_macro2_solves": 0
+        },
+        "C_HANDWRITTEN": {
+          "n_seeds": 12,
+          "mean_solve_rate": 0.756944,
+          "total_solved": 327,
+          "total_eval": 432,
+          "total_fp": 10,
+          "mean_eval_ops": 740.31,
+          "mean_disc_ops": 0.0,
+          "mean_actual_spent_ops_per_task": 740.31,
+          "mean_pruned_by_laws": 0.0,
+          "total_macro2_solves": 0
+        },
+        "C_INHERITANCE_ONLY": {
+          "n_seeds": 12,
+          "mean_solve_rate": 0.731482,
+          "total_solved": 316,
+          "total_eval": 432,
+          "total_fp": 11,
+          "mean_eval_ops": 790.35,
+          "mean_disc_ops": 3595.7,
+          "mean_actual_spent_ops_per_task": 890.23,
+          "mean_pruned_by_laws": 0.0,
+          "total_macro2_solves": 0
+        },
+        "C_NO_INHERITANCE": {
+          "n_seeds": 12,
+          "mean_solve_rate": 0.74537,
+          "total_solved": 322,
+          "total_eval": 432,
+          "total_fp": 11,
+          "mean_eval_ops": 771.94,
+          "mean_disc_ops": 3889.5,
+          "mean_actual_spent_ops_per_task": 879.99,
+          "mean_pruned_by_laws": 1299.4,
+          "total_macro2_solves": 0
+        },
+        "C_RANDOM_SEARCH": {
+          "n_seeds": 12,
+          "mean_solve_rate": 0.391204,
+          "total_solved": 169,
+          "total_eval": 432,
+          "total_fp": 9,
+          "mean_eval_ops": 1195.98,
+          "mean_disc_ops": 0.0,
+          "mean_actual_spent_ops_per_task": 1195.98,
+          "mean_pruned_by_laws": 0.0,
+          "total_macro2_solves": 0
+        },
+        "C_RESET_MEMORY": {
+          "n_seeds": 12,
+          "mean_solve_rate": 0.405093,
+          "total_solved": 175,
+          "total_eval": 432,
+          "total_fp": 6,
+          "mean_eval_ops": 1192.43,
+          "mean_disc_ops": 6418.5,
+          "mean_actual_spent_ops_per_task": 1370.73,
+          "mean_pruned_by_laws": 0.0,
+          "total_macro2_solves": 0
+        },
+        "G0_FROZEN_PLAIN": {
+          "n_seeds": 12,
+          "mean_solve_rate": 0.405093,
+          "total_solved": 175,
+          "total_eval": 432,
+          "total_fp": 6,
+          "mean_eval_ops": 1192.43,
+          "mean_disc_ops": 0.0,
+          "mean_actual_spent_ops_per_task": 1192.43,
+          "mean_pruned_by_laws": 0.0,
+          "total_macro2_solves": 0
+        },
+        "G1_DISCOVER_R1": {
+          "n_seeds": 12,
+          "mean_solve_rate": 0.731482,
+          "total_solved": 316,
+          "total_eval": 432,
+          "total_fp": 11,
+          "mean_eval_ops": 790.35,
+          "mean_disc_ops": 3595.7,
+          "mean_actual_spent_ops_per_task": 890.23,
+          "mean_pruned_by_laws": 0.0,
+          "total_macro2_solves": 0
+        },
+        "G2_LAW_COMPILE_R2": {
+          "n_seeds": 12,
+          "mean_solve_rate": 0.743056,
+          "total_solved": 321,
+          "total_eval": 432,
+          "total_fp": 11,
+          "mean_eval_ops": 772.11,
+          "mean_disc_ops": 3922.3,
+          "mean_actual_spent_ops_per_task": 881.06,
+          "mean_pruned_by_laws": 1305.2,
+          "total_macro2_solves": 0
+        },
+        "G3_SOFT_EB_YIELD": {
+          "n_seeds": 12,
+          "mean_solve_rate": 0.768519,
+          "total_solved": 332,
+          "total_eval": 432,
+          "total_fp": 12,
+          "mean_eval_ops": 702.72,
+          "mean_disc_ops": 5888.5,
+          "mean_actual_spent_ops_per_task": 866.3,
+          "mean_pruned_by_laws": 1047.1,
+          "total_macro2_solves": 0
+        },
+        "G4_META_CANON_MACROS": {
+          "n_seeds": 12,
+          "mean_solve_rate": 0.782407,
+          "total_solved": 338,
+          "total_eval": 432,
+          "total_fp": 12,
+          "mean_eval_ops": 738.07,
+          "mean_disc_ops": 6418.5,
+          "mean_actual_spent_ops_per_task": 916.36,
+          "mean_pruned_by_laws": 996.3,
+          "total_macro2_solves": 17
+        },
+        "G5_LONGITUDINAL_GOV": {
+          "n_seeds": 12,
+          "mean_solve_rate": 0.784722,
+          "total_solved": 339,
+          "total_eval": 432,
+          "total_fp": 10,
+          "mean_eval_ops": 678.8,
+          "mean_disc_ops": 15130.0,
+          "mean_actual_spent_ops_per_task": 1099.08,
+          "mean_pruned_by_laws": 918.8,
+          "total_macro2_solves": 0
+        },
+        "V6_FROZEN_G3_HARDPRUNE": {
+          "n_seeds": 12,
+          "mean_solve_rate": 0.789352,
+          "total_solved": 341,
+          "total_eval": 432,
+          "total_fp": 14,
+          "mean_eval_ops": 655.92,
+          "mean_disc_ops": 8924.1,
+          "mean_actual_spent_ops_per_task": 903.81,
+          "mean_pruned_by_laws": 930.1,
+          "total_macro2_solves": 24
+        }
+      },
+      "contrasts": [
+        {
+          "id": "H1_G4_vs_G0",
+          "treatment": "G4_META_CANON_MACROS",
+          "control": "G0_FROZEN_PLAIN",
+          "primary": true,
+          "sesoi": 0.1,
+          "ops_cap": 1.0,
+          "mean_diff": 0.377315,
+          "ci95": [
+            0.337963,
+            0.414352
+          ],
+          "perm_p1": 0.000244,
+          "holm_p1": 0.001464,
+          "seed_record": "12+/00/0-",
+          "actual_spent_ops_ratio": 0.7685,
+          "eval_only_ops_ratio": 0.619,
+          "pass": true
+        },
+        {
+          "id": "H2_V7G3_vs_V6G3",
+          "treatment": "G3_SOFT_EB_YIELD",
+          "control": "V6_FROZEN_G3_HARDPRUNE",
+          "primary": true,
+          "sesoi": 0.0,
+          "ops_cap": 1.0,
+          "mean_diff": -0.020833,
+          "ci95": [
+            -0.039351,
+            -0.002315
+          ],
+          "perm_p1": 0.982422,
+          "holm_p1": 1.0,
+          "seed_record": "2+/30/7-",
+          "actual_spent_ops_ratio": 0.9585,
+          "eval_only_ops_ratio": 1.0714,
+          "pass": false
+        },
+        {
+          "id": "H3_G4_vs_G1",
+          "treatment": "G4_META_CANON_MACROS",
+          "control": "G1_DISCOVER_R1",
+          "primary": true,
+          "sesoi": 0.02,
+          "ops_cap": 1.05,
+          "mean_diff": 0.050926,
+          "ci95": [
+            0.037037,
+            0.06713
+          ],
+          "perm_p1": 0.000488,
+          "holm_p1": 0.00244,
+          "seed_record": "11+/10/0-",
+          "actual_spent_ops_ratio": 1.0293,
+          "eval_only_ops_ratio": 0.9338,
+          "pass": true
+        },
+        {
+          "id": "H4_G4_vs_HAND",
+          "treatment": "G4_META_CANON_MACROS",
+          "control": "C_HANDWRITTEN",
+          "primary": true,
+          "sesoi": 0.02,
+          "ops_cap": 1.15,
+          "mean_diff": 0.025463,
+          "ci95": [
+            0.00463,
+            0.048611
+          ],
+          "perm_p1": 0.010742,
+          "holm_p1": 0.032226,
+          "seed_record": "8+/20/2-",
+          "actual_spent_ops_ratio": 1.2378,
+          "eval_only_ops_ratio": 0.997,
+          "pass": false
+        },
+        {
+          "id": "H5_G4_vs_NONREC",
+          "treatment": "G4_META_CANON_MACROS",
+          "control": "C_COMPUTE_MATCHED_NONREC",
+          "primary": true,
+          "sesoi": 0.02,
+          "ops_cap": 1.05,
+          "mean_diff": 0.037037,
+          "ci95": [
+            0.018519,
+            0.05787
+          ],
+          "perm_p1": 0.001953,
+          "holm_p1": 0.007812,
+          "seed_record": "9+/30/0-",
+          "actual_spent_ops_ratio": 1.053,
+          "eval_only_ops_ratio": 0.9673,
+          "pass": false
+        },
+        {
+          "id": "H6_G2_vs_NO_INHERIT",
+          "treatment": "G2_LAW_COMPILE_R2",
+          "control": "C_NO_INHERITANCE",
+          "primary": true,
+          "sesoi": 0.0,
+          "ops_cap": 1.0,
+          "mean_diff": -0.002315,
+          "ci95": [
+            -0.006944,
+            0.0
+          ],
+          "perm_p1": 1.0,
+          "holm_p1": 1.0,
+          "seed_record": "0+/110/1-",
+          "actual_spent_ops_ratio": 1.0012,
+          "eval_only_ops_ratio": 1.0002,
+          "pass": false
+        },
+        {
+          "id": "S1_G5_vs_V6G3",
+          "treatment": "G5_LONGITUDINAL_GOV",
+          "control": "V6_FROZEN_G3_HARDPRUNE",
+          "primary": false,
+          "sesoi": 0.0,
+          "ops_cap": 1.05,
+          "mean_diff": -0.00463,
+          "ci95": [
+            -0.030093,
+            0.016204
+          ],
+          "perm_p1": 0.683594,
+          "holm_p1": null,
+          "seed_record": "4+/40/4-",
+          "actual_spent_ops_ratio": 1.216,
+          "eval_only_ops_ratio": 1.0349,
+          "pass": false
+        },
+        {
+          "id": "S2_G5_vs_HAND",
+          "treatment": "G5_LONGITUDINAL_GOV",
+          "control": "C_HANDWRITTEN",
+          "primary": false,
+          "sesoi": 0.02,
+          "ops_cap": 1.15,
+          "mean_diff": 0.027778,
+          "ci95": [
+            0.002315,
+            0.050926
+          ],
+          "perm_p1": 0.032227,
+          "holm_p1": null,
+          "seed_record": "8+/20/2-",
+          "actual_spent_ops_ratio": 1.4846,
+          "eval_only_ops_ratio": 0.9169,
+          "pass": false
+        },
+        {
+          "id": "S3_G3_vs_G2",
+          "treatment": "G3_SOFT_EB_YIELD",
+          "control": "G2_LAW_COMPILE_R2",
+          "primary": false,
+          "sesoi": 0.0,
+          "ops_cap": 1.05,
+          "mean_diff": 0.025463,
+          "ci95": [
+            0.011574,
+            0.039352
+          ],
+          "perm_p1": 0.007812,
+          "holm_p1": null,
+          "seed_record": "7+/50/0-",
+          "actual_spent_ops_ratio": 0.9832,
+          "eval_only_ops_ratio": 0.9101,
+          "pass": true
+        },
+        {
+          "id": "S4_G4_vs_G3",
+          "treatment": "G4_META_CANON_MACROS",
+          "control": "G3_SOFT_EB_YIELD",
+          "primary": false,
+          "sesoi": 0.0,
+          "ops_cap": 1.05,
+          "mean_diff": 0.013889,
+          "ci95": [
+            0.004629,
+            0.025463
+          ],
+          "perm_p1": 0.0625,
+          "holm_p1": null,
+          "seed_record": "4+/80/0-",
+          "actual_spent_ops_ratio": 1.0578,
+          "eval_only_ops_ratio": 1.0503,
+          "pass": false
+        },
+        {
+          "id": "S5_G2_vs_G1",
+          "treatment": "G2_LAW_COMPILE_R2",
+          "control": "G1_DISCOVER_R1",
+          "primary": false,
+          "sesoi": 0.0,
+          "ops_cap": 1.0,
+          "mean_diff": 0.011574,
+          "ci95": [
+            0.00463,
+            0.018519
+          ],
+          "perm_p1": 0.03125,
+          "holm_p1": null,
+          "seed_record": "5+/70/0-",
+          "actual_spent_ops_ratio": 0.9897,
+          "eval_only_ops_ratio": 0.9769,
+          "pass": true
+        },
+        {
+          "id": "S6_G2_vs_FIXED_PLAN",
+          "treatment": "G2_LAW_COMPILE_R2",
+          "control": "C_FIXED_SCHEDULE_NO_PLANNER",
+          "primary": false,
+          "sesoi": 0.0,
+          "ops_cap": 1.0,
+          "mean_diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "perm_p1": 1.0,
+          "holm_p1": null,
+          "seed_record": "0+/120/0-",
+          "actual_spent_ops_ratio": 1.0188,
+          "eval_only_ops_ratio": 1.0001,
+          "pass": false
+        },
+        {
+          "id": "S7_G4_vs_RESET",
+          "treatment": "G4_META_CANON_MACROS",
+          "control": "C_RESET_MEMORY",
+          "primary": false,
+          "sesoi": 0.1,
+          "ops_cap": 1.0,
+          "mean_diff": 0.377315,
+          "ci95": [
+            0.337963,
+            0.414352
+          ],
+          "perm_p1": 0.000244,
+          "holm_p1": null,
+          "seed_record": "12+/00/0-",
+          "actual_spent_ops_ratio": 0.6685,
+          "eval_only_ops_ratio": 0.619,
+          "pass": true
+        },
+        {
+          "id": "S8_G4_vs_RANDOM",
+          "treatment": "G4_META_CANON_MACROS",
+          "control": "C_RANDOM_SEARCH",
+          "primary": false,
+          "sesoi": 0.1,
+          "ops_cap": 1.0,
+          "mean_diff": 0.391204,
+          "ci95": [
+            0.351851,
+            0.430556
+          ],
+          "perm_p1": 0.000244,
+          "holm_p1": null,
+          "seed_record": "12+/00/0-",
+          "actual_spent_ops_ratio": 0.7662,
+          "eval_only_ops_ratio": 0.6171,
+          "pass": true
+        },
+        {
+          "id": "S9_G1_vs_G0",
+          "treatment": "G1_DISCOVER_R1",
+          "control": "G0_FROZEN_PLAIN",
+          "primary": false,
+          "sesoi": 0.1,
+          "ops_cap": 1.0,
+          "mean_diff": 0.326389,
+          "ci95": [
+            0.296296,
+            0.358796
+          ],
+          "perm_p1": 0.000244,
+          "holm_p1": null,
+          "seed_record": "12+/00/0-",
+          "actual_spent_ops_ratio": 0.7466,
+          "eval_only_ops_ratio": 0.6628,
+          "pass": true
+        },
+        {
+          "id": "S10_G5_vs_G4",
+          "treatment": "G5_LONGITUDINAL_GOV",
+          "control": "G4_META_CANON_MACROS",
+          "primary": false,
+          "sesoi": 0.0,
+          "ops_cap": 1.05,
+          "mean_diff": 0.002315,
+          "ci95": [
+            -0.023148,
+            0.027778
+          ],
+          "perm_p1": 0.5,
+          "holm_p1": null,
+          "seed_record": "3+/60/3-",
+          "actual_spent_ops_ratio": 1.1994,
+          "eval_only_ops_ratio": 0.9197,
+          "pass": false
+        },
+        {
+          "id": "S11_G5_vs_G3",
+          "treatment": "G5_LONGITUDINAL_GOV",
+          "control": "G3_SOFT_EB_YIELD",
+          "primary": false,
+          "sesoi": 0.0,
+          "ops_cap": 1.05,
+          "mean_diff": 0.016204,
+          "ci95": [
+            -0.00463,
+            0.039352
+          ],
+          "perm_p1": 0.132812,
+          "holm_p1": null,
+          "seed_record": "5+/50/2-",
+          "actual_spent_ops_ratio": 1.2687,
+          "eval_only_ops_ratio": 0.966,
+          "pass": false
+        },
+        {
+          "id": "S12_G5_vs_G2",
+          "treatment": "G5_LONGITUDINAL_GOV",
+          "control": "G2_LAW_COMPILE_R2",
+          "primary": false,
+          "sesoi": 0.0,
+          "ops_cap": 1.05,
+          "mean_diff": 0.041667,
+          "ci95": [
+            0.018519,
+            0.05787
+          ],
+          "perm_p1": 0.003174,
+          "holm_p1": null,
+          "seed_record": "11+/00/1-",
+          "actual_spent_ops_ratio": 1.2474,
+          "eval_only_ops_ratio": 0.8792,
+          "pass": false
+        },
+        {
+          "id": "S13_G4_vs_G2",
+          "treatment": "G4_META_CANON_MACROS",
+          "control": "G2_LAW_COMPILE_R2",
+          "primary": false,
+          "sesoi": 0.0,
+          "ops_cap": 1.05,
+          "mean_diff": 0.039352,
+          "ci95": [
+            0.025463,
+            0.05787
+          ],
+          "perm_p1": 0.000977,
+          "holm_p1": null,
+          "seed_record": "10+/20/0-",
+          "actual_spent_ops_ratio": 1.0401,
+          "eval_only_ops_ratio": 0.9559,
+          "pass": true
+        },
+        {
+          "id": "S14_G3_vs_HAND",
+          "treatment": "G3_SOFT_EB_YIELD",
+          "control": "C_HANDWRITTEN",
+          "primary": false,
+          "sesoi": 0.0,
+          "ops_cap": 1.15,
+          "mean_diff": 0.011574,
+          "ci95": [
+            -0.009259,
+            0.037037
+          ],
+          "perm_p1": 0.171875,
+          "holm_p1": null,
+          "seed_record": "4+/50/3-",
+          "actual_spent_ops_ratio": 1.1702,
+          "eval_only_ops_ratio": 0.9492,
+          "pass": false
+        },
+        {
+          "id": "S15_G3_vs_NONREC",
+          "treatment": "G3_SOFT_EB_YIELD",
+          "control": "C_COMPUTE_MATCHED_NONREC",
+          "primary": false,
+          "sesoi": 0.0,
+          "ops_cap": 1.0,
+          "mean_diff": 0.023148,
+          "ci95": [
+            0.002315,
+            0.041667
+          ],
+          "perm_p1": 0.037109,
+          "holm_p1": null,
+          "seed_record": "8+/30/1-",
+          "actual_spent_ops_ratio": 0.9955,
+          "eval_only_ops_ratio": 0.921,
+          "pass": true
+        },
+        {
+          "id": "S16_G2_vs_HAND",
+          "treatment": "G2_LAW_COMPILE_R2",
+          "control": "C_HANDWRITTEN",
+          "primary": false,
+          "sesoi": 0.0,
+          "ops_cap": 1.05,
+          "mean_diff": -0.013889,
+          "ci95": [
+            -0.030093,
+            0.009259
+          ],
+          "perm_p1": 0.878906,
+          "holm_p1": null,
+          "seed_record": "1+/40/7-",
+          "actual_spent_ops_ratio": 1.1901,
+          "eval_only_ops_ratio": 1.043,
+          "pass": false
+        }
+      ],
+      "primary_passed": 2,
+      "primary_total": 6
+    }
+  }
+}

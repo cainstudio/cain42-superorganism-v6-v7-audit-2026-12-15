@@ -1,0 +1,26 @@
+{
+ "schema": "cain42.v6.external_verification_scope.v1",
+ "checked_utc": "2026-12-15",
+ "record": "https://zenodo.org/records/25246277",
+ "doi": "10.5281/zenodo.25246277",
+ "name_as_published": "Darla Brown",
+ "identity_independently_established": false,
+ "unaffiliated": "self-declared under signature; not independently confirmed",
+ "target": {"experiment": "KSR-81R (frozen engine)", "repository": "cainstudio/cain-43-independent-reproduction", "commit": "a33ac0a48b125eaa810ad86d9411a6718c3bc6f0", "private_cain42_engine": false},
+ "classification": {
+  "signed_attestation": "VALID",
+  "document_audit": "NOT_EVIDENCED",
+  "offline_verification": "CLAIMED_OUTPUT_NOT_PUBLIC",
+  "live_frozen_engine_reproduction": "SIGNED_CLAIM_PENDING_RAW_OUTPUT",
+  "project_class_D_complete": false,
+  "new_scientific_replication": false
+ },
+ "class_D_items_missing_from_deposit": ["6 execution logs", "7 raw per-seed output", "8 independent scoring file", "9 published comparison (EVALUATION.json and report)"],
+ "class_D_item_needing_clarification": "10 deviations: the digest lists termux_patch.diff while the attestation declares none",
+ "digest_files_listed": 51,
+ "digest_files_deposited": 1,
+ "counts": {"signed_external_live_run_claims": 1, "complete_class_D_reproductions": 0, "independent_external_scientific_replications": 0},
+ "supports": ["a holder of the published key signed the statement", "the statement names the exact frozen engine", "the deposited files are unaltered"],
+ "does_not_support": ["independent confirmation of the run", "KSR-81R scientific conclusions", "AGI", "Level E", "established RSI", "endorsement of CAIN-42"],
+ "clarification_request": "DRAFTED_NOT_SENT"
+}
