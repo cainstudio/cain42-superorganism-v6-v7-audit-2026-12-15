@@ -1,6 +1,6 @@
 # CAIN-42: audit of Superorganism V6 and V7, with a census of all public research
 
-AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Independent external scientific replications: 0
+AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · External verification of this repository: open
 
 **This is an internal audit.** It uses separate code from the experiments, but it was done by an AI agent (Claude) working for the same project on the same machine. It is not an outside review or a replication.
 
@@ -46,3 +46,6 @@ python3 v7_audit/v7_controls.py v7_audit/engine v6/v6_engine data/v7/v7_multidom
 - The extra controls are development evidence on the same seeds as V6 and V7. They were not preregistered.
 - The equal-compute comparisons give the baseline a larger search budget and match total operations approximately. The exact ratios are in the tables.
 - The audited repositories are unchanged: [V6 at `15540aab`](https://github.com/cainstudio/cain42-superorganism-v6-maximum-evolution-2026-12-15/tree/15540aabd6095b527649ea3633949192a5e8e174), [V7 at `43917e74`](https://github.com/cainstudio/cain42-superorganism-v7-recursive-evolution/tree/43917e74e9b19324658a56cd8811360d27253a24).
+
+## External verification of CAIN-42
+[Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) signed a paid offline review of 100 public repositories (165 checks, 8 December 2026). [Darla Brown](https://zenodo.org/records/25246277) signed a reproduction of the frozen KSR-81R engine (15 December 2026; raw output not public yet). Neither covered this repository.
